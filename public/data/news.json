@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-11-29T18:04:46.793Z",
-  "itemCount": 1854,
+  "generatedAt": "2026-11-30T00:11:49.577Z",
+  "itemCount": 1855,
   "sources": [
     {
       "name": "Azure Updates",
@@ -34,6 +34,14 @@
     }
   ],
   "items": [
+    {
+      "source": "Microsoft Security Blog",
+      "category": "Security",
+      "title": "Defending against ARTEX with Microsoft Perception",
+      "link": "https://www.microsoft.com/en-us/security/blog/2026/11/29/defending-against-artex-with-microsoft-perception/",
+      "summary": "ARTEX attacks at machine speed. See how Microsoft Perception turns one threat article into exposure checks, detections, and prioritized fixes.",
+      "publishedAt": "2026-11-29T18:15:41.000Z"
+    },
     {
       "source": "Azure Updates",
       "category": "Azure",
