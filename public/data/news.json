@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-11-30T18:05:12.121Z",
-  "itemCount": 1855,
+  "generatedAt": "2026-12-01T00:13:30.579Z",
+  "itemCount": 1860,
   "sources": [
     {
       "name": "Azure Updates",
@@ -34,6 +34,46 @@
     }
   ],
   "items": [
+    {
+      "source": "Azure Updates",
+      "category": "Azure",
+      "title": "[In preview] Public Preview: PITR Immutability",
+      "link": "https://azure.microsoft.com/updates?id=582185",
+      "summary": "PITR Immutability enhances data protection in Azure Database for PostgreSQL by preventing point-in-time recovery backups from being deleted or modified during the configured retention period, helping ensure your backups remain available when you need them",
+      "publishedAt": "2026-11-30T22:16:45.000Z"
+    },
+    {
+      "source": "Azure Updates",
+      "category": "Azure",
+      "title": "[Launched] Generally Available: Support for Up to Four Geo-Replicas with Hyperscale",
+      "link": "https://azure.microsoft.com/updates?id=582195",
+      "summary": "Azure SQL Database Hyperscale now supports up to four geo-replicas to provide more flexibility for disaster recovery, regional scale-out, and migration scenarios.Learn more.",
+      "publishedAt": "2026-11-30T21:03:47.000Z"
+    },
+    {
+      "source": "Azure Updates",
+      "category": "Azure",
+      "title": "[Launched] Generally Available: Major Version Upgrade Validation for 8.0 to 8.4 – Azure Database for MySQL",
+      "link": "https://azure.microsoft.com/updates?id=582067",
+      "summary": "Adds validation to major version upgrades from MySQL 8.0 to 8.4 so problems are caught before the upgrade starts, not during it. The checks look for things 8.4 no longer supports, such as removed or changed server parameters, the mysql_native_password aut",
+      "publishedAt": "2026-11-30T19:59:11.000Z"
+    },
+    {
+      "source": "Azure Updates",
+      "category": "Azure",
+      "title": "[In preview] Public Preview: IPv6 support for Azure Storage",
+      "link": "https://azure.microsoft.com/updates?id=582247",
+      "summary": "Azure Storage now supports IPv6 in public preview in all public Azure regions. You can publish dedicated IPv6 endpoints for your storage accounts, so IPv6-capable applications and devices can connect natively without translation gateways or proxies. Your",
+      "publishedAt": "2026-11-30T19:57:41.000Z"
+    },
+    {
+      "source": "Azure Updates",
+      "category": "Azure",
+      "title": "Announcing: Azure File Sync in Australia Central, Australia Central 2, Austria East, Chile Central, Denmark East and Mexico Central",
+      "link": "https://azure.microsoft.com/updates?id=582307",
+      "summary": "Azure File Sync enables seamless tiering of data from on-premises Windows Servers to Azure Files for hybrid use cases and simplified migration. It also enables you to leverage the performance, flexibility and compatibility of your on-premises Windows file",
+      "publishedAt": "2026-11-30T17:41:29.000Z"
+    },
     {
       "source": "Microsoft Security Blog",
       "category": "Security",
