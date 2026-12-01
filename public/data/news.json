@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-01T12:07:29.297Z",
-  "itemCount": 1860,
+  "generatedAt": "2026-12-01T18:07:00.686Z",
+  "itemCount": 1862,
   "sources": [
     {
       "name": "Azure Updates",
@@ -34,6 +34,22 @@
     }
   ],
   "items": [
+    {
+      "source": "Azure Updates",
+      "category": "Azure",
+      "title": "[Launched] Generally Available: Azure Database for MySQL Flexible Server in India South Central",
+      "link": "https://azure.microsoft.com/updates?id=582081",
+      "summary": "Azure Database for MySQL Flexible Server is now generally available in the new India South Central Azure region. Customers in India get a new in-country region to place managed MySQL workloads closer to their users, with more options for data residency an",
+      "publishedAt": "2026-12-01T17:26:20.000Z"
+    },
+    {
+      "source": "Microsoft Security Blog",
+      "category": "Security",
+      "title": "Microsoft named a Leader in the first-ever Gartner® Magic Quadrant™ for Integrated Security Operations Center Systems",
+      "link": "https://www.microsoft.com/en-us/security/blog/2026/12/01/microsoft-named-a-leader-in-the-first-ever-gartner-magic-quadrant-for-integrated-security-operations-center-systems/",
+      "summary": "​We’re honored that Microsoft has been named a Leader in the inaugural Gartner® Magic Quadrant™ for Integrated Security Operations Center Systems.",
+      "publishedAt": "2026-12-01T17:00:00.000Z"
+    },
     {
       "source": "Azure Updates",
       "category": "Azure",
