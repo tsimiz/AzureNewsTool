@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-01T18:07:00.686Z",
-  "itemCount": 1862,
+  "generatedAt": "2026-12-02T00:11:54.343Z",
+  "itemCount": 1885,
   "sources": [
     {
       "name": "Azure Updates",
@@ -35,6 +35,22 @@
   ],
   "items": [
     {
+      "source": "Microsoft Developer Blogs",
+      "category": "Developer",
+      "title": "Visual Studio Code 1.149 (Insiders)",
+      "link": "https://devblogs.microsoft.com/vscode-blog/visual-studio-code-1.149-(insiders)",
+      "summary": "Learn what's new in Visual Studio Code 1.149 (Insiders) Read the full article",
+      "publishedAt": "2026-12-02T17:00:00.000Z"
+    },
+    {
+      "source": "Microsoft Developer Blogs",
+      "category": "Developer",
+      "title": "Build a .NET decision agent with Microsoft Agent Framework and Foundry",
+      "link": "https://devblogs.microsoft.com/dotnet/build-a-decisionpowered-dotnet-agent-with-microsoft-agent-framework-and-microsoft-foundry",
+      "summary": "When I show a .NET agent demo, the first interaction is usually a conversation: ask a question, get an answer, call a tool. But some applications need something much smaller. Given a support ticket, which team should handle it? Given an incident, how urgent is it? Those are useful jobs for an agent, even when there is no conversational mode",
+      "publishedAt": "2026-12-01T18:00:00.000Z"
+    },
+    {
       "source": "Azure Updates",
       "category": "Azure",
       "title": "[Launched] Generally Available: Azure Database for MySQL Flexible Server in India South Central",
@@ -43,12 +59,76 @@
       "publishedAt": "2026-12-01T17:26:20.000Z"
     },
     {
+      "source": "Microsoft Developer Blogs",
+      "category": "Developer",
+      "title": "DirectStorage 1.4 and the Game Asset Conditioning Library 1.2 are now available",
+      "link": "https://devblogs.microsoft.com/directx/directstorage-1-4-and-the-game-asset-conditioning-library-1-2-are-now-available",
+      "summary": "Today we're releasing DirectStorage 1.4 and the Game Asset Conditioning Library (GACL) 1.2. Both previewed earlier this year, in March and June, adding Z",
+      "publishedAt": "2026-12-01T17:04:01.000Z"
+    },
+    {
+      "source": "Microsoft Developer Blogs",
+      "category": "Developer",
+      "title": "PreserveApplicationData",
+      "link": "https://devblogs.microsoft.com/insidemsix/preserveapplicationdata-msix-package-removal",
+      "summary": "MSIX strives to cleanly uninstall when a package is removed for a user. By default, removing an MSIX package also removes its ApplicationData. That's usually the desired cleanup behavior. However, the PreserveApplicationData option allows ApplicationData to be preserved when packages are removed for a user. Applicati",
+      "publishedAt": "2026-12-01T17:00:40.000Z"
+    },
+    {
       "source": "Microsoft Security Blog",
       "category": "Security",
       "title": "Microsoft named a Leader in the first-ever Gartner® Magic Quadrant™ for Integrated Security Operations Center Systems",
       "link": "https://www.microsoft.com/en-us/security/blog/2026/12/01/microsoft-named-a-leader-in-the-first-ever-gartner-magic-quadrant-for-integrated-security-operations-center-systems/",
       "summary": "​We’re honored that Microsoft has been named a Leader in the inaugural Gartner® Magic Quadrant™ for Integrated Security Operations Center Systems.",
       "publishedAt": "2026-12-01T17:00:00.000Z"
+    },
+    {
+      "source": "Microsoft Developer Blogs",
+      "category": "Developer",
+      "title": "Engineering Durable AI Agents for Production: Design Decisions Behind the GA Release of the Durable Extension for Microsoft Agent Framework",
+      "link": "https://devblogs.microsoft.com/agent-framework/engineering-durable-ai-agents-for-production-design-decisions-behind-ga",
+      "summary": "",
+      "publishedAt": "2026-12-01T16:49:06.000Z"
+    },
+    {
+      "source": "Microsoft Developer Blogs",
+      "category": "Developer",
+      "title": "Accelerate SharePoint Embedded development with coding agents",
+      "link": "https://devblogs.microsoft.com/microsoft365dev/accelerate-sharepoint-embedded-development-with-coding-agents",
+      "summary": "SharePoint Embedded gives developers API-first document storage and Microsoft 365 collaboration capabilities for custom applications. With the",
+      "publishedAt": "2026-12-01T14:00:38.000Z"
+    },
+    {
+      "source": "Microsoft Developer Blogs",
+      "category": "Developer",
+      "title": "Enterprise Live Migrations is now generally available",
+      "link": "https://devblogs.microsoft.com/devops/elm",
+      "summary": "Move Azure DevOps repositories to GitHub Enterprise Cloud with data residency while minimizing disruption We're excited to announce the general availability of Azure DevOps Enterprise Live Migrations (ELM). Over the last several years, we've encouraged customers to move their repositories from Azure Repos to",
+      "publishedAt": "2026-12-01T02:01:57.000Z"
+    },
+    {
+      "source": "Microsoft Developer Blogs",
+      "category": "Developer",
+      "title": "Everything released in November 2026 for Azure Developer CLI",
+      "link": "https://devblogs.microsoft.com/azure-sdk/azure-developer-cli-azd-november-2026",
+      "summary": "Welcome to the November 2026 edition of the Azure Developer CLI (azd) release blog. This post covers releases 1.37.3, 1.38.0,",
+      "publishedAt": "2026-12-01T00:44:52.000Z"
+    },
+    {
+      "source": "Microsoft Developer Blogs",
+      "category": "Developer",
+      "title": "Technical report on the unified GitHub Copilot inline suggestions model",
+      "link": "https://devblogs.microsoft.com/vscode-blog/technical-report-on-the-unified-github-copilot-inline-suggestions-model",
+      "summary": "Explore the full technical report on training, evaluation, and editor design behind GitHub Copilot's new unified inline code editing model. Read the full article",
+      "publishedAt": "2026-12-01T00:00:00.000Z"
+    },
+    {
+      "source": "Microsoft Developer Blogs",
+      "category": "Developer",
+      "title": "Come build an AI teammate for Teams with us this December",
+      "link": "https://devblogs.microsoft.com/microsoft365dev/build-an-ai-teammate-in-teams-dev-camp-and-guidance-sessions",
+      "summary": "Code along with the Teams Agent Platform team in three live sessions this December, then book time with our engineers whenever you need a hand. This December, we want to build with you. Most agents start in a 1:1 chat, but the real value shows up when your agent joins a channel or group chat and works alongside the whole team. Gettin",
+      "publishedAt": "2026-11-30T22:59:48.000Z"
     },
     {
       "source": "Azure Updates",
@@ -91,12 +171,60 @@
       "publishedAt": "2026-11-30T17:41:29.000Z"
     },
     {
+      "source": "Microsoft Developer Blogs",
+      "category": "Developer",
+      "title": "New ransomware recovery guidance for Azure Cosmos DB",
+      "link": "https://devblogs.microsoft.com/cosmosdb/new-ransomware-recovery-guidance-for-azure-cosmos-db",
+      "summary": "Practical guidance for preparing for a cyberattack and recovering a trusted environment. New ransomware recovery guidance for Azure Cosmos DB is now available on Microsoft Learn. It walks through preparing your accounts, responding to unauthorized access, selecting a",
+      "publishedAt": "2026-11-30T16:13:37.000Z"
+    },
+    {
+      "source": "Microsoft Developer Blogs",
+      "category": "Developer",
+      "title": "Build for What’s Next: A New Compatibility Model for Visual Studio Extensions",
+      "link": "https://devblogs.microsoft.com/visualstudio/a-new-compatibility-model-for-visual-studio-extensions",
+      "summary": "Last year, with Visual Studio 2026, we took the first step in modernizing extension compatibility: the Visual Studio Installer now automatically brings your installed VSIX extensions forward when you upgrade from Visual Studio 2022. Extensions built against supported APIs keep working across Visual Studio releases. Visual Studio 2026 versio",
+      "publishedAt": "2026-11-30T16:00:00.000Z"
+    },
+    {
+      "source": "Microsoft Developer Blogs",
+      "category": "Developer",
+      "title": "Version control is not the same as version numbers",
+      "link": "https://devblogs.microsoft.com/oldnewthing/20261130-05/?p=112904",
+      "summary": "A few months ago, Microsoft Comic Chat was released as open source. Comic Chat was an IRC client that rendered the conversation in the style of a comic book, with automatic placement of cha",
+      "publishedAt": "2026-11-30T15:00:05.000Z"
+    },
+    {
+      "source": "Microsoft Developer Blogs",
+      "category": "Developer",
+      "title": "Your server wasn’t slow, it was waiting. We fixed it with this paper",
+      "link": "https://devblogs.microsoft.com/azure-sql/your-server-wasnt-slow-it-was-waiting-we-fixed-it-with-this-paper",
+      "summary": "Under the Hood: The Research Behind Microsoft SQL, part 4 This is a really interesting type of engineering paper. No new architecture, no new theory. Just a team looking hard at a bottleneck everyone had accepted",
+      "publishedAt": "2026-11-30T11:47:37.000Z"
+    },
+    {
       "source": "Microsoft Security Blog",
       "category": "Security",
       "title": "Defending against ARTEX with Microsoft Perception",
       "link": "https://www.microsoft.com/en-us/security/blog/2026/11/29/defending-against-artex-with-microsoft-perception/",
       "summary": "ARTEX attacks at machine speed. See how Microsoft Perception turns one threat article into exposure checks, detections, and prioritized fixes.",
       "publishedAt": "2026-11-29T18:15:41.000Z"
+    },
+    {
+      "source": "Microsoft Developer Blogs",
+      "category": "Developer",
+      "title": "Could we use the CoreApplication Properties to manage the lifetime of an object that refuses to be marshaled?",
+      "link": "https://devblogs.microsoft.com/oldnewthing/20261127-00/?p=112901",
+      "summary": "We've been looking at why it seems like the Core­Application.Properties frees objects when their source apartment shuts down, and why that is just a mirage. But this was all in the context of figuring out how to create a fake agile reference to an object that refuses to be marshaled, so let's see if any of this",
+      "publishedAt": "2026-11-27T15:00:00.000Z"
+    },
+    {
+      "source": "Microsoft Developer Blogs",
+      "category": "Developer",
+      "title": "What happens when you put a non-agile object in the CoreApplication Properties?",
+      "link": "https://devblogs.microsoft.com/oldnewthing/20261126-00/?p=112899",
+      "summary": "Last time, we noticed that non-agile objects in the Core­Application.Properties appear to behave differently from agile ob",
+      "publishedAt": "2026-11-26T15:00:00.000Z"
     },
     {
       "source": "Azure Updates",
@@ -113,6 +241,14 @@
       "link": "https://azure.microsoft.com/updates?id=568586",
       "summary": "Support for Java 8, 11 and 17 on Azure Functions is ending on September 1, 2027. Your apps that are hosted on Azure Functions will continue to run, but security updates will no longer be available, and we’ll no longer provide customer service for Java 8,",
       "publishedAt": "2026-11-25T21:53:30.000Z"
+    },
+    {
+      "source": "Microsoft Developer Blogs",
+      "category": "Developer",
+      "title": "Microsoft Agent Framework repository update",
+      "link": "https://devblogs.microsoft.com/agent-framework/microsoft-agent-framework-repository-update",
+      "summary": "We apologize for the disruption caused by the Microsoft Agent Framework repository’s temporary unavailability. This is a necessary precaution. We’re working to restore access as soon as possible, but don’t yet have a confirmed timeline. The repository will remain unavailable until we can confidently determine it is safe to re-enable.",
+      "publishedAt": "2026-11-25T20:14:50.000Z"
     },
     {
       "source": "Microsoft Security Blog",
@@ -137,6 +273,54 @@
       "link": "https://devblogs.microsoft.com/vscode-blog/visual-studio-code-1.148-(insiders)",
       "summary": "Learn what is new in the latest Visual Studio Code Insiders build, including agent session management and editor tab improvements. Read the full article",
       "publishedAt": "2026-11-25T17:00:00.000Z"
+    },
+    {
+      "source": "Microsoft Developer Blogs",
+      "category": "Developer",
+      "title": "Visual Studio Code 1.148",
+      "link": "https://devblogs.microsoft.com/vscode-blog/visual-studio-code-1.148",
+      "summary": "Learn what's new in Visual Studio Code 1.148 Read the full article",
+      "publishedAt": "2026-11-25T17:00:00.000Z"
+    },
+    {
+      "source": "Microsoft Developer Blogs",
+      "category": "Developer",
+      "title": "Visual Studio Code 1.148",
+      "link": "https://devblogs.microsoft.com/external-blogs/visual-studio-code-1-148-insiders",
+      "summary": "Learn what's new in Visual Studio Code 1.148 Read the full article",
+      "publishedAt": "2026-11-25T17:00:00.000Z"
+    },
+    {
+      "source": "Microsoft Developer Blogs",
+      "category": "Developer",
+      "title": "Why did it seem that the entries in the CoreApplication Properties expired when the source application shut down?",
+      "link": "https://devblogs.microsoft.com/oldnewthing/20261125-00/?p=112895",
+      "summary": "Last time, we confirmed that entries in the Core­Application.Properties are not tied to the lifetime of the apartment that added them. Bu",
+      "publishedAt": "2026-11-25T15:00:00.000Z"
+    },
+    {
+      "source": "Microsoft Developer Blogs",
+      "category": "Developer",
+      "title": "Do inconsistent docs hurt AI coding agents?",
+      "link": "https://devblogs.microsoft.com/blog/do-inconsistent-docs-hurt-ai-coding-agents",
+      "summary": "Every product's docs drift out of step with the product. A product that's been around for years has pages written against features that have since changed, and each change reaches only the pages someone remembers to update. A product that's moving fast, as many are today with AI, drifts even sooner. An endpoint gets renamed or a setting mov",
+      "publishedAt": "2026-11-25T11:46:06.000Z"
+    },
+    {
+      "source": "Microsoft Developer Blogs",
+      "category": "Developer",
+      "title": "Action required: Update app-only permissions for SharePoint tenant App Catalog writes",
+      "link": "https://devblogs.microsoft.com/microsoft365dev/action-required-update-app-only-permissions-for-sharepoint-tenant-app-catalog-writes",
+      "summary": "We are introducing an additional authorization requirement for applications that use app-only authentication to write directly to specific surfaces in the SharePoint tenant App Catalog. Starting January 31, 2027, affected app-only workflows must have the SharePointTenantSettings.ReadWrite.All application pe",
+      "publishedAt": "2026-11-25T09:01:55.000Z"
+    },
+    {
+      "source": "Microsoft Developer Blogs",
+      "category": "Developer",
+      "title": "All or nothing: distributed transactions in Azure Cosmos DB",
+      "link": "https://devblogs.microsoft.com/cosmosdb/all-or-nothing-distributed-transactions-in-azure-cosmos-db",
+      "summary": "Azure Cosmos DB for NoSQL can now commit writes across partition keys, containers, and databases as one atomic unit. Distributed transactions are currently in public preview. Every operation commits, or none of them do. Previously, applications that needed atomic operations across multiple logical partitions often relied on",
+      "publishedAt": "2026-11-24T21:39:03.000Z"
     },
     {
       "source": "Microsoft Developer Blogs",
