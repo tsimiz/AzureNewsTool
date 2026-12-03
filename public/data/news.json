@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-03T12:07:27.984Z",
-  "itemCount": 1889,
+  "generatedAt": "2026-12-03T18:05:08.757Z",
+  "itemCount": 1891,
   "sources": [
     {
       "name": "Azure Updates",
@@ -34,6 +34,22 @@
     }
   ],
   "items": [
+    {
+      "source": "Azure Updates",
+      "category": "Azure",
+      "title": "[In preview] Public Preview: Managed At-Scale OpenTelemetry Data Collection using Azure Monitor pipeline",
+      "link": "https://azure.microsoft.com/updates?id=582683",
+      "summary": "Managed collection of OpenTelemetry (OTel) data at scale is now available in public preview in Azure Monitor pipeline. OpenTelemetry gives teams a common standard for instrumentation, but collecting that telemetry at scale has typically meant running and",
+      "publishedAt": "2026-12-03T17:00:34.000Z"
+    },
+    {
+      "source": "Microsoft Security Blog",
+      "category": "Security",
+      "title": "What&#8217;s new in Microsoft Security: December 2026",
+      "link": "https://www.microsoft.com/en-us/security/blog/2026/12/03/whats-new-in-microsoft-security-december-2026/",
+      "summary": "This month’s In the Loop focuses on their practical implications for security, endpoint, and identity teams.",
+      "publishedAt": "2026-12-03T17:00:00.000Z"
+    },
     {
       "source": "Microsoft Security Blog",
       "category": "Security",
