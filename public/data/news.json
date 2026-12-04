@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-03T18:05:08.757Z",
-  "itemCount": 1891,
+  "generatedAt": "2026-12-04T00:13:00.252Z",
+  "itemCount": 1907,
   "sources": [
     {
       "name": "Azure Updates",
@@ -35,6 +35,38 @@
   ],
   "items": [
     {
+      "source": "Microsoft Developer Blogs",
+      "category": "Developer",
+      "title": "Visual Studio Code 1.150 (Insiders)",
+      "link": "https://devblogs.microsoft.com/vscode-blog/visual-studio-code-1.150-(insiders)",
+      "summary": "Learn what is new in Visual Studio Code 1.150 (Insiders) Read the full article",
+      "publishedAt": "2026-12-09T17:00:00.000Z"
+    },
+    {
+      "source": "Microsoft Developer Blogs",
+      "category": "Developer",
+      "title": "Make your next learning decision count with Pluralsight",
+      "link": "https://devblogs.microsoft.com/visualstudio/make-your-next-learning-decision-count-with-pluralsight",
+      "summary": "",
+      "publishedAt": "2026-12-03T20:00:14.000Z"
+    },
+    {
+      "source": "Azure Updates",
+      "category": "Azure",
+      "title": "[Launched] Generally Available: Configure server information exposure in Azure Application Gateway",
+      "link": "https://azure.microsoft.com/updates?id=582734",
+      "summary": "Azure Application Gateway now lets you disable gateway-identifying information in the Server HTTP response header and default error pages. This capability gives customers greater control over the infrastructure details exposed to clients, helping align Ap",
+      "publishedAt": "2026-12-03T19:21:32.000Z"
+    },
+    {
+      "source": "Microsoft Developer Blogs",
+      "category": "Developer",
+      "title": "Give your team a paved path with Aspire configuration sources",
+      "link": "https://devblogs.microsoft.com/aspire/aspire-configuration-sources",
+      "summary": "You're ready to create a new app. But where's the team's starter template? Does it already include CI and deployment? And where are the skills that teach your coding agent how your team builds apps? You ask in chat. Someone sends a link. The link is from 2023. Your team might have worked hard to solve all these onboarding problems,",
+      "publishedAt": "2026-12-03T18:00:00.000Z"
+    },
+    {
       "source": "Azure Updates",
       "category": "Azure",
       "title": "[In preview] Public Preview: Managed At-Scale OpenTelemetry Data Collection using Azure Monitor pipeline",
@@ -51,12 +83,52 @@
       "publishedAt": "2026-12-03T17:00:00.000Z"
     },
     {
+      "source": "Microsoft Developer Blogs",
+      "category": "Developer",
+      "title": "What does Windows \"posix-style delete\" mean, and how do I get it?",
+      "link": "https://devblogs.microsoft.com/oldnewthing/20261203-00/?p=112918",
+      "summary": "Windows added a new way of deleting files, known as \"posix-style delete\". You do it by opening the file with DELETE access and then calling Set­File­Information­By­Handle with File­Disposition­Info­Ex and a FILE_DISPOSITION_INFO_EX structure that specifies",
+      "publishedAt": "2026-12-03T15:00:00.000Z"
+    },
+    {
       "source": "Microsoft Security Blog",
       "category": "Security",
       "title": "Unpacking the SoftwareOK attack chain: A Python RAT and native backdoor",
       "link": "https://www.microsoft.com/en-us/security/blog/2026/12/02/unpacking-the-softwareok-attack-chain-a-python-rat-and-native-backdoor/",
       "summary": "Microsoft investigates tampered Q-Dir and DesktopOK installers that deployed Python-based backdoors, enabling persistent remote access to Windows devices.",
       "publishedAt": "2026-12-03T02:34:26.000Z"
+    },
+    {
+      "source": "Microsoft Developer Blogs",
+      "category": "Developer",
+      "title": "Intelligent Terminal v0.3.33: Supporting OSC 7501, quality improvements across agents, sidebar and sessions",
+      "link": "https://devblogs.microsoft.com/commandline/intelligent-terminal-v0-3-33-quality-improvements-across-agents-sidebar-and-sessions",
+      "summary": "Intelligent Terminal v0.3.3301.0: Quality improvements across agents, sessions, and shells Intelligent Terminal v0.3.3301.0 has a clear focus on quality, with dozens of features, fixes, and improvements across agent status, session restoration, shell integration, the sidebar, and the Agent Pane. Agent warnings now stay acc",
+      "publishedAt": "2026-12-02T22:30:25.000Z"
+    },
+    {
+      "source": "Microsoft Developer Blogs",
+      "category": "Developer",
+      "title": "LinAlg Matrix and Shader Model 6.10 are now generally available with Agility SDK 1.621",
+      "link": "https://devblogs.microsoft.com/directx/agility-sdk-1-621-retail-and-shader-model-6-10",
+      "summary": "As promised in our last release blog in October: today, we're pleased to announce Agility SDK 1.621 along with DXC 1.10.2611, bringing Shader Model 6.10 to retail. Shader Model 6.10 includes LinAlg Matrix, which gives developers",
+      "publishedAt": "2026-12-02T18:05:27.000Z"
+    },
+    {
+      "source": "Microsoft Developer Blogs",
+      "category": "Developer",
+      "title": "WARP is now redistributable with your Windows applications",
+      "link": "https://devblogs.microsoft.com/directx/warp-is-now-redistributable-with-your-windows-applications",
+      "summary": "You asked for a way to ship WARP with your applications. We heard your feedback, and today we're announcing WARP 1.0.23, the first release licensed for redistribution with end-user Windows applications. Available through the Microsoft.Direct3D.WARP NuGet package, this rele",
+      "publishedAt": "2026-12-02T18:00:35.000Z"
+    },
+    {
+      "source": "Microsoft Developer Blogs",
+      "category": "Developer",
+      "title": "PIX 2612.02: day-one support for Agility SDK 1.621, including LinAlg",
+      "link": "https://devblogs.microsoft.com/pix/pix-2612-02",
+      "summary": "Today we released PIX 2612.02, which you can download here. LinAlg support is available for debugging in PIX today, as part of our day-one support for the new DirectX Agility SDK release. Inspecting LinAlg matrix variables in the Shader Debugger is coming in a PIX update later in Decem",
+      "publishedAt": "2026-12-02T17:25:45.000Z"
     },
     {
       "source": "Azure Updates",
@@ -83,12 +155,52 @@
       "publishedAt": "2026-12-02T17:00:00.000Z"
     },
     {
+      "source": "Microsoft Developer Blogs",
+      "category": "Developer",
+      "title": "Visual Studio Code 1.149",
+      "link": "https://devblogs.microsoft.com/vscode-blog/visual-studio-code-1.149",
+      "summary": "Learn what's new in Visual Studio Code 1.149 Read the full article",
+      "publishedAt": "2026-12-02T17:00:00.000Z"
+    },
+    {
+      "source": "Microsoft Developer Blogs",
+      "category": "Developer",
+      "title": "Visual Studio Code 1.149",
+      "link": "https://devblogs.microsoft.com/external-blogs/visual-studio-code-1-149-insiders",
+      "summary": "Learn what's new in Visual Studio Code 1.149 Read the full article",
+      "publishedAt": "2026-12-02T17:00:00.000Z"
+    },
+    {
+      "source": "Microsoft Developer Blogs",
+      "category": "Developer",
+      "title": "The dialog manager doesn&#039;t remember the resource ID, but that doesn&#039;t stop you from leaving your own breadcrumbs",
+      "link": "https://devblogs.microsoft.com/oldnewthing/20261202-00/?p=112913",
+      "summary": "Some time ago, I noted that there is no way to recover the dialog resource ID that produced a dialog. I meant that in the sense that the dialog manager has no way of providing that info",
+      "publishedAt": "2026-12-02T15:00:00.000Z"
+    },
+    {
+      "source": "Microsoft Developer Blogs",
+      "category": "Developer",
+      "title": "Customize Visual Studio with our latest settings updates!",
+      "link": "https://devblogs.microsoft.com/visualstudio/customize-visual-studio-with-our-latest-settings-updates",
+      "summary": "With Visual Studio 2026, we introduced a new settings experience that made it easier to find, understand, and change your settings, all within a more consistent and unified experience. Since then, we’ve continued building on it, and we’re excited to share some of the biggest customization updates yet. Fonts & Colors is the first big",
+      "publishedAt": "2026-12-02T13:00:40.000Z"
+    },
+    {
       "source": "Microsoft Security Blog",
       "category": "Security",
       "title": "Threat actors use AI-assisted framework to target Linux systems",
       "link": "https://www.microsoft.com/en-us/security/blog/2026/12/01/threat-actors-use-ai-assisted-framework-to-target-linux-systems-cyberstrike/",
       "summary": "Learn how AI-assisted attacks accelerated Linux server intrusions, and how defenders can detect, contain, and mitigate similar activity.",
       "publishedAt": "2026-12-01T22:34:57.000Z"
+    },
+    {
+      "source": "Microsoft Developer Blogs",
+      "category": "Developer",
+      "title": "Azure SDK Release (November 2026)",
+      "link": "https://devblogs.microsoft.com/azure-sdk/azure-sdk-release-november-2026",
+      "summary": "Thank you for your interest in the new Azure SDKs! We release new features, improvements, and bug fixes every month. Subscribe to our Azure SDK Blog RSS Feed to get notified when a new release is available. You can find links to packages, code, and docs on our",
+      "publishedAt": "2026-12-01T21:55:37.000Z"
     },
     {
       "source": "Microsoft Developer Blogs",
@@ -141,6 +253,14 @@
     {
       "source": "Microsoft Developer Blogs",
       "category": "Developer",
+      "title": "Why is Windows Explorer displaying a message about a software conflict with Roblox?",
+      "link": "https://devblogs.microsoft.com/oldnewthing/20261201-00/?p=112909",
+      "summary": "A customer received a notification [warning: salty language] that purported to be coming from Explorer:",
+      "publishedAt": "2026-12-01T15:00:00.000Z"
+    },
+    {
+      "source": "Microsoft Developer Blogs",
+      "category": "Developer",
       "title": "Accelerate SharePoint Embedded development with coding agents",
       "link": "https://devblogs.microsoft.com/microsoft365dev/accelerate-sharepoint-embedded-development-with-coding-agents",
       "summary": "SharePoint Embedded gives developers API-first document storage and Microsoft 365 collaboration capabilities for custom applications. With the",
@@ -167,6 +287,14 @@
       "category": "Developer",
       "title": "Technical report on the unified GitHub Copilot inline suggestions model",
       "link": "https://devblogs.microsoft.com/vscode-blog/technical-report-on-the-unified-github-copilot-inline-suggestions-model",
+      "summary": "Explore the full technical report on training, evaluation, and editor design behind GitHub Copilot's new unified inline code editing model. Read the full article",
+      "publishedAt": "2026-12-01T00:00:00.000Z"
+    },
+    {
+      "source": "Microsoft Developer Blogs",
+      "category": "Developer",
+      "title": "Technical report on the unified GitHub Copilot inline suggestions model",
+      "link": "https://devblogs.microsoft.com/external-blogs/technical-report-on-the-unified-github-copilot-inline-suggestions-model",
       "summary": "Explore the full technical report on training, evaluation, and editor design behind GitHub Copilot's new unified inline code editing model. Read the full article",
       "publishedAt": "2026-12-01T00:00:00.000Z"
     },
