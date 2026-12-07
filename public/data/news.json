@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-07T12:05:27.547Z",
-  "itemCount": 1907,
+  "generatedAt": "2026-12-07T18:04:56.423Z",
+  "itemCount": 1908,
   "sources": [
     {
       "name": "Azure Updates",
@@ -41,6 +41,14 @@
       "link": "https://devblogs.microsoft.com/vscode-blog/visual-studio-code-1.150-(insiders)",
       "summary": "Learn what is new in Visual Studio Code 1.150 (Insiders) Read the full article",
       "publishedAt": "2026-12-09T17:00:00.000Z"
+    },
+    {
+      "source": "Azure Updates",
+      "category": "Azure",
+      "title": "[Launched] Generally Available: Terraform support for Azure HorizonDB",
+      "link": "https://azure.microsoft.com/updates?id=578291",
+      "summary": "Azure HorizonDB adds native support in the Azure Provider for Terraform, enabling you to provision and manage HorizonDB resources using declarative infrastructure-as-code workflows. With this support, you can: Define supported Azure HorizonDB resources",
+      "publishedAt": "2026-12-07T16:52:26.000Z"
     },
     {
       "source": "Microsoft Developer Blogs",
