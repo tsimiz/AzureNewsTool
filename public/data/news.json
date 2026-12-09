@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-08T18:04:55.066Z",
-  "itemCount": 1910,
+  "generatedAt": "2026-12-09T00:09:55.136Z",
+  "itemCount": 1925,
   "sources": [
     {
       "name": "Azure Updates",
@@ -43,12 +43,92 @@
       "publishedAt": "2026-12-09T17:00:00.000Z"
     },
     {
+      "source": "Microsoft Security Blog",
+      "category": "Security",
+      "title": "ClickFix campaign targets crypto users with AI coding agent",
+      "link": "https://www.microsoft.com/en-us/security/blog/2026/12/08/clickfix-campaign-targets-crypto-users-with-ai-coding-agent/",
+      "summary": "Microsoft Threat Intelligence identified a ClickFix campaign targeting cryptocurrency users that deploys a malicious browser extension and abuses a legitimate AI coding agent to steal data.",
+      "publishedAt": "2026-12-08T19:31:32.000Z"
+    },
+    {
+      "source": "Microsoft Developer Blogs",
+      "category": "Developer",
+      "title": "Upgrade your declarative workflows for safer, more reliable outbound requests",
+      "link": "https://devblogs.microsoft.com/agent-framework/upgrade-your-declarative-workflows-for-safer-more-reliable-outbound-requests",
+      "summary": "Microsoft Agent Framework .NET 1.28.0 and Python 1.25.0 change how declarative workflows call HTTP APIs and MCP tools. The .NET 1.29.0 release adds an allowed-host requirement and changes HTTP factory configuration for the .NET MCP handler. If you use these features, update your handler setup",
+      "publishedAt": "2026-12-08T18:33:05.000Z"
+    },
+    {
+      "source": "Azure Updates",
+      "category": "Azure",
+      "title": "[Launched] Generally Available: Microsoft Azure now available from new cloud region in Taiwan",
+      "link": "https://azure.microsoft.com/updates?id=582662",
+      "summary": "Microsoft announces the opening of its cloud region in Taiwan to accelerate digital transformation and AI innovation. The Taiwan North region provides Taiwanese customers with local, secure cloud infrastructure, supporting local data residency, low latenc",
+      "publishedAt": "2026-12-08T18:30:10.000Z"
+    },
+    {
+      "source": "Microsoft Developer Blogs",
+      "category": "Developer",
+      "title": "Using PackageStatus.Disabled to Coordinate External Location Updates",
+      "link": "https://devblogs.microsoft.com/insidemsix/packagestatus-disabled-external-location-updates",
+      "summary": "Updating a package with an External Location often involves changes that are tightly coupled with the unpackaged software. In these cases, the package and unpackaged software must be updated together. Using one without the other can lead to compatibility issues.",
+      "publishedAt": "2026-12-08T17:00:39.000Z"
+    },
+    {
+      "source": "Microsoft Developer Blogs",
+      "category": "Developer",
+      "title": "Foundry hosted agents: run coding harnesses like OpenCode and Pi",
+      "link": "https://devblogs.microsoft.com/foundry/coding-harnesses-hosted-agents",
+      "summary": "",
+      "publishedAt": "2026-12-08T14:34:28.000Z"
+    },
+    {
+      "source": "Microsoft Developer Blogs",
+      "category": "Developer",
+      "title": "Secure by design: Keep your data in your tenant with SharePoint Embedded - Part 1",
+      "link": "https://devblogs.microsoft.com/microsoft365dev/secure-by-design-keep-your-data-in-your-tenant-with-sharepoint-embedded",
+      "summary": "When a software vendor (ISV) tells you their application \"stores documents in SharePoint Embedded,\" the first questions from a security team are predictable.",
+      "publishedAt": "2026-12-08T14:00:48.000Z"
+    },
+    {
+      "source": "Microsoft Developer Blogs",
+      "category": "Developer",
+      "title": "A2A Agent for .NET Reaches Release Candidate",
+      "link": "https://devblogs.microsoft.com/agent-framework/a2a-agent-for-net-reaches-release-candidate",
+      "summary": "You can now connect your .NET applications to remote agents built by other teams, partners, or vendors - on any framework, in any language - through an API that is ready to build on. The A2A Agent (Microsoft.Agents.AI.A2A) in Microsoft Agent Framework has reached Release Candidate. The API is feat",
+      "publishedAt": "2026-12-08T11:21:00.000Z"
+    },
+    {
+      "source": "Microsoft Developer Blogs",
+      "category": "Developer",
+      "title": "Hosted agents on your own AKS cluster, in public preview",
+      "link": "https://devblogs.microsoft.com/foundry/hosted-agents-on-your-own-aks-public-preview",
+      "summary": "",
+      "publishedAt": "2026-12-07T21:32:38.000Z"
+    },
+    {
       "source": "Azure Updates",
       "category": "Azure",
       "title": "[Launched] Generally Available: Post-quantum TLS key exchange for Azure App Service and Azure Functions",
       "link": "https://azure.microsoft.com/updates?id=582748",
       "summary": "Azure App Service and Azure Functions are rolling out post-quantum TLS protection in public Azure. Compatible TLS 1.3 clients automatically negotiate the hybrid X25519MLKEM768 key exchange, combining classical X25519 with post-quantum ML-KEM-768.The rollo",
       "publishedAt": "2026-12-07T18:20:41.000Z"
+    },
+    {
+      "source": "Microsoft Developer Blogs",
+      "category": "Developer",
+      "title": "Add semantic search to Jellyfin with the .NET AI stack",
+      "link": "https://devblogs.microsoft.com/dotnet/jellyfin-semantic-search-dotnet-ai-stack",
+      "summary": "It's December, and you want to watch something festive. Not too festive, though. You want some action in it, something like Die Hard, if you're in the camp that counts it as a Christmas movie. That's easy to describe and hard to search for. Nothing in the title says Christmas, and the genre just says action. Titles and genres don't",
+      "publishedAt": "2026-12-07T18:05:00.000Z"
+    },
+    {
+      "source": "Microsoft Developer Blogs",
+      "category": "Developer",
+      "title": "Announcing Azure Speech LLM 11-2026: 103 Languages Across 166 Locales",
+      "link": "https://devblogs.microsoft.com/foundry/announcing-azure-ai-speech-llm-11-2026",
+      "summary": "Announcing Azure Speech LLM 11-2026: 103 Languages Across 166 Locales Expand global coverage with multilingual transcription across more than 100 languages in a single model. The latest release of LLM Speech 11-2026 more than doubles Azure LLM Speech language coverage, from 50 languages in 09-2026 to 103 languages across 166 locales.",
+      "publishedAt": "2026-12-07T18:02:11.000Z"
     },
     {
       "source": "Azure Updates",
@@ -65,6 +145,46 @@
       "link": "https://azure.microsoft.com/updates?id=578291",
       "summary": "Azure HorizonDB adds native support in the Azure Provider for Terraform, enabling you to provision and manage HorizonDB resources using declarative infrastructure-as-code workflows. With this support, you can: Define supported Azure HorizonDB resources",
       "publishedAt": "2026-12-07T16:52:26.000Z"
+    },
+    {
+      "source": "Power Platform Blog",
+      "category": "Power Platform",
+      "title": "Announcing the public preview of the Link to Fabric monitoring dashboard",
+      "link": "https://www.microsoft.com/en-us/power-platform/blog/2026/12/07/announcing-the-public-preview-of-the-link-to-fabric-monitoring-dashboard/",
+      "summary": "Business teams report that their data isn&#8217;t fresh, but IT teams need visibility into what&#8217;s happening with sync. This has been a recurring customer pain point, and better monitoring has been one of your top requests. The Link to Fabric monitoring dashboard, now in public preview, is our first step toward closing that gap.",
+      "publishedAt": "2026-12-07T15:00:00.000Z"
+    },
+    {
+      "source": "Microsoft Developer Blogs",
+      "category": "Developer",
+      "title": "API design note: Avoiding the mutex trap",
+      "link": "https://devblogs.microsoft.com/oldnewthing/20261207-00/?p=112931",
+      "summary": "While reviewing some new proposed APIs, I noted that one of them fell into what I'm going to call the mutex trap. The design was that when you called GetOrCreateItem(name), it returned the item with that name, creating one if necessary. But there is a catch: If the item is corrupted, then the system recovers as m",
+      "publishedAt": "2026-12-07T15:00:00.000Z"
+    },
+    {
+      "source": "Microsoft Developer Blogs",
+      "category": "Developer",
+      "title": "Announcing TypeScript 7.1 RC",
+      "link": "https://devblogs.microsoft.com/typescript/announcing-typescript-7-1-rc",
+      "summary": "Today we're excited to announce the Release Candidate (RC) of TypeScript 7.1! npm install -D typescript@rc Let's take a look at what's new in TypeScript 7.1! What's New Since the Beta? Since TypeScrip",
+      "publishedAt": "2026-12-04T18:47:44.000Z"
+    },
+    {
+      "source": "Microsoft Developer Blogs",
+      "category": "Developer",
+      "title": "Fun fact: HTML DOM addEventListener discards duplicates",
+      "link": "https://devblogs.microsoft.com/oldnewthing/20261204-32/?p=112926",
+      "summary": "A little-known quirk of the addEventListener method in the HTML DOM is that it discards duplicates. let counter = 0; function logMessage(e) { console.log(`${++counter} ${e.detail.text}`); } let sampleEvent = new EventTarget(); sampleEvent.addEventListener(\"message\", logMessage); sampleEvent.addEventListe",
+      "publishedAt": "2026-12-04T15:00:32.000Z"
+    },
+    {
+      "source": "Microsoft Developer Blogs",
+      "category": "Developer",
+      "title": "HTML widgets in Teams: give your agent a canvas, not just a reply",
+      "link": "https://devblogs.microsoft.com/microsoft365dev/html-widgets-in-teams-give-your-agent-a-canvas-not-just-a-reply",
+      "summary": "Most agents still answer in prose. That suits a quick fact, but not the jobs where people need to compare options, test an assumption or act on a result. Those tasks need something people can interact with, not just read. HTML widgets, now in",
+      "publishedAt": "2026-12-03T23:38:43.000Z"
     },
     {
       "source": "Microsoft Developer Blogs",
