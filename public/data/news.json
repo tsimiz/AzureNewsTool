@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-10T06:08:25.769Z",
-  "itemCount": 1926,
+  "generatedAt": "2026-12-10T12:06:53.279Z",
+  "itemCount": 1927,
   "sources": [
     {
       "name": "Azure Updates",
@@ -41,6 +41,14 @@
       "link": "https://azure.microsoft.com/updates?id=582477",
       "summary": "We’re excited to announce PostgreSQL 19 support for the AI extension stack on Azure Database for PostgreSQL Flexible Server: azure_ai, pg_diskann, Apache AGE, and pgvector. Together, these extensions help you connect to AI models, generate and work with e",
       "publishedAt": "2026-12-09T18:13:23.000Z"
+    },
+    {
+      "source": "Azure Blog",
+      "category": "Azure",
+      "title": "Azure Storage innovations: Built to evolve for AI, cloud-native, and mission-critical applications",
+      "link": "https://azure.microsoft.com/en-us/blog/azure-storage-innovations-built-to-evolve-for-ai-cloud-native-and-mission-critical-applications/",
+      "summary": "Azure Storage is becoming the memory for AI. See what we announced at Microsoft Ignite 2026, from Azure Blob Storage Turbo tier and Blob over RDMA for GPUs to durable agent memory, Azure Elastic SAN Next Generation, and Azure Files scale for cloud-native and mission-critical workloads.",
+      "publishedAt": "2026-12-09T18:00:00.000Z"
     },
     {
       "source": "Microsoft Developer Blogs",
