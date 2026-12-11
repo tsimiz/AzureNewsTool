@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-11T00:12:17.800Z",
-  "itemCount": 1928,
+  "generatedAt": "2026-12-11T06:08:07.398Z",
+  "itemCount": 1946,
   "sources": [
     {
       "name": "Azure Updates",
@@ -35,6 +35,14 @@
   ],
   "items": [
     {
+      "source": "Microsoft Developer Blogs",
+      "category": "Developer",
+      "title": "Visual Studio Code 1.151 (Insiders)",
+      "link": "https://devblogs.microsoft.com/vscode-blog/visual-studio-code-1.151-(insiders)",
+      "summary": "Learn what's new in Visual Studio Code 1.151 (Insiders) Read the full article",
+      "publishedAt": "2026-12-15T17:00:00.000Z"
+    },
+    {
       "source": "Microsoft Security Blog",
       "category": "Security",
       "title": "From first alert to verified outcome: How to operationalize Microsoft Perception",
@@ -43,12 +51,84 @@
       "publishedAt": "2026-12-10T20:37:18.000Z"
     },
     {
+      "source": "Microsoft Developer Blogs",
+      "category": "Developer",
+      "title": "Reducing friction when deploying Office Add-ins to enterprises: Office.js now available on .microsoft",
+      "link": "https://devblogs.microsoft.com/microsoft365dev/reducing-friction-when-deploying-office-add-ins-to-enterprises-office-js-now-available-on-microsoft",
+      "summary": "Deploying an Office Add-in to an enterprise customer can involve lengthy discussions with IT administrators about which URLs to allow. Microsoft 365 Unified Domains aims to simplify allow list ma",
+      "publishedAt": "2026-12-10T20:00:03.000Z"
+    },
+    {
+      "source": "Microsoft Developer Blogs",
+      "category": "Developer",
+      "title": "Anticipating complexity without overengineering your .NET applications",
+      "link": "https://devblogs.microsoft.com/visualstudio/anticipating-complexity-without-overengineering-your-net-applications",
+      "summary": "",
+      "publishedAt": "2026-12-10T18:30:05.000Z"
+    },
+    {
+      "source": "Microsoft Developer Blogs",
+      "category": "Developer",
+      "title": "Year in Review: Microsoft SQL updates in 2026",
+      "link": "https://devblogs.microsoft.com/azure-sql/year-in-review-microsoft-sql-updates-in-2026",
+      "summary": "",
+      "publishedAt": "2026-12-10T17:37:42.000Z"
+    },
+    {
+      "source": "Microsoft Developer Blogs",
+      "category": "Developer",
+      "title": "Freehand: What if the model managed it&#039;s own context?",
+      "link": "https://devblogs.microsoft.com/agent-framework/freehand-with-maf",
+      "summary": "Most coding agents come with a growing collection of tools, reminders, and workflow rules. Freehand, a project from Microsoft researchers, asks how much of that machinery a capable model actually needs. Its ans",
+      "publishedAt": "2026-12-10T15:15:07.000Z"
+    },
+    {
+      "source": "Microsoft Developer Blogs",
+      "category": "Developer",
+      "title": "VS Code Sweeper: reviewing 25,000 issues, and when we let a bot close one",
+      "link": "https://devblogs.microsoft.com/vscode-blog/vs-code-sweeper:-reviewing-25,000-issues,-and-when-we-let-a-bot-close-one",
+      "summary": "How the VS Code team used AI to review 25,000 open issues, why it only proposed closes for months, and what it took before a bot could close one. Read the full article",
+      "publishedAt": "2026-12-10T00:00:00.000Z"
+    },
+    {
+      "source": "Microsoft Developer Blogs",
+      "category": "Developer",
+      "title": "VS Code Sweeper: reviewing 25,000 issues, and when we let a bot close one",
+      "link": "https://devblogs.microsoft.com/external-blogs/vs-code-sweeper-reviewing-25000-issues-and-when-we-let-a-bot-close-one",
+      "summary": "How the VS Code team used AI to review 25,000 open issues, why it only proposed closes for months, and what it took before a bot could close one. Read the full article",
+      "publishedAt": "2026-12-10T00:00:00.000Z"
+    },
+    {
+      "source": "Microsoft Developer Blogs",
+      "category": "Developer",
+      "title": "Announcing WPA MCP: AI-assisted trace analysis in Windows Performance Analyzer",
+      "link": "https://devblogs.microsoft.com/performance-diagnostics/wpa-mcp",
+      "summary": "Windows Performance Analyzer (WPA) is one of the most powerful tools for understanding system performance on Windows. Engineers use it to investigate Event Tracing for Windows (ETW) traces across CPU, memory, disk, networking, scheduling, input, and many other areas of the operating system. That power comes with complexity. A single trace c",
+      "publishedAt": "2026-12-09T23:28:34.000Z"
+    },
+    {
+      "source": "Microsoft Developer Blogs",
+      "category": "Developer",
+      "title": "Aspire skills are now an agent plugin",
+      "link": "https://devblogs.microsoft.com/aspire/aspire-agent-skills-plugins",
+      "summary": "Aspire skills teach your coding agent how Aspire works. We update them often in microsoft/aspire-skills, to keep up with changes in Aspire and to help your agent work with Aspire more effectively. Before Aspire 17.0, those updates were slow to reach you. aspire agent ini",
+      "publishedAt": "2026-12-09T20:22:26.000Z"
+    },
+    {
       "source": "Azure Updates",
       "category": "Azure",
       "title": "[In preview] Public Preview: PostgreSQL 19 support for the AI extension stack on Azure Database for PostgreSQL",
       "link": "https://azure.microsoft.com/updates?id=582477",
       "summary": "We’re excited to announce PostgreSQL 19 support for the AI extension stack on Azure Database for PostgreSQL Flexible Server: azure_ai, pg_diskann, Apache AGE, and pgvector. Together, these extensions help you connect to AI models, generate and work with e",
       "publishedAt": "2026-12-09T18:13:23.000Z"
+    },
+    {
+      "source": "Microsoft Developer Blogs",
+      "category": "Developer",
+      "title": "Serve open models with vLLM, .NET, and Aspire",
+      "link": "https://devblogs.microsoft.com/dotnet/vllm-dotnet-aspire",
+      "summary": "Open models, like the ones on Hugging Face, give you a lot of control. You pick the model, you decide where it runs, and your data stays inside infrastructure you own. The tricky part is serving those models well. Someone has to load them onto a GPU, handle many requests at once, and expose an API your apps can call. That's what vLLM",
+      "publishedAt": "2026-12-09T18:05:00.000Z"
     },
     {
       "source": "Azure Blog",
@@ -65,6 +145,62 @@
       "link": "https://devblogs.microsoft.com/vscode-blog/visual-studio-code-1.150-(insiders)",
       "summary": "Learn what is new in Visual Studio Code 1.150 (Insiders) Read the full article",
       "publishedAt": "2026-12-09T17:00:00.000Z"
+    },
+    {
+      "source": "Microsoft Developer Blogs",
+      "category": "Developer",
+      "title": "Visual Studio Code 1.150",
+      "link": "https://devblogs.microsoft.com/vscode-blog/visual-studio-code-1.150",
+      "summary": "Learn what's new in Visual Studio Code 1.150 Read the full article",
+      "publishedAt": "2026-12-09T17:00:00.000Z"
+    },
+    {
+      "source": "Microsoft Developer Blogs",
+      "category": "Developer",
+      "title": "Visual Studio Code 1.150",
+      "link": "https://devblogs.microsoft.com/external-blogs/visual-studio-code-1-150-insiders",
+      "summary": "Learn what's new in Visual Studio Code 1.150 Read the full article",
+      "publishedAt": "2026-12-09T17:00:00.000Z"
+    },
+    {
+      "source": "Microsoft Developer Blogs",
+      "category": "Developer",
+      "title": "Why was the undefined opcode fault defined as a fault rather than a trap?",
+      "link": "https://devblogs.microsoft.com/oldnewthing/20261209-00/?p=112940",
+      "summary": "Some time ago, I discussed the difference between faults and traps. The undefined opcode exception is a fault, whereas software interrupts are traps. As a result, you cannot use an int 6 instruct",
+      "publishedAt": "2026-12-09T15:00:00.000Z"
+    },
+    {
+      "source": "Microsoft Developer Blogs",
+      "category": "Developer",
+      "title": "Go 1.27.5-1 and 1.26.12-1 Microsoft builds now available",
+      "link": "https://devblogs.microsoft.com/go/go-1-27-5-1-and-1-26-12-1-microsoft-builds-now-available",
+      "summary": "A new release of the Microsoft build of Go including security fixes is now available for download. For more information about this release and the changes included, see the table below: Microsoft Release Upstream Tag",
+      "publishedAt": "2026-12-09T08:00:09.000Z"
+    },
+    {
+      "source": "Microsoft Developer Blogs",
+      "category": "Developer",
+      "title": "December patches for Azure DevOps Server",
+      "link": "https://devblogs.microsoft.com/devops/december-patches-for-azure-devops-server-4",
+      "summary": "We are releasing new patches for our self‑hosted product, Azure DevOps Server. For the best and most secure product experience, customers should run the latest supported release of Azure DevOps Server and apply required updates within the publ",
+      "publishedAt": "2026-12-09T01:09:05.000Z"
+    },
+    {
+      "source": "Microsoft Developer Blogs",
+      "category": "Developer",
+      "title": "DirectX Compute Graph Compiler (DXCGC) &#039;26",
+      "link": "https://devblogs.microsoft.com/directx/directx-compute-graph-compiler26-and-plans-ahead",
+      "summary": "Additional Contributors: Sheil Kumar, Jeff Bloomfield, Murali Ambati What’s done, Current, and Future",
+      "publishedAt": "2026-12-09T00:27:25.000Z"
+    },
+    {
+      "source": "Microsoft Developer Blogs",
+      "category": "Developer",
+      "title": ".NET and .NET Framework December 2026 servicing updates",
+      "link": "https://devblogs.microsoft.com/dotnet/dotnet-and-dotnet-framework-december-2026-servicing-updates",
+      "summary": "The December 8, 2026 servicing updates for .NET 10 and .NET 11 include security and non-security fixes. This post brings together the security advisories, release notes, and download links for this month’s updates, along with resources for .NET Framework servicing.",
+      "publishedAt": "2026-12-08T22:35:06.000Z"
     },
     {
       "source": "Microsoft Security Blog",
@@ -97,6 +233,14 @@
       "link": "https://devblogs.microsoft.com/insidemsix/packagestatus-disabled-external-location-updates",
       "summary": "Updating a package with an External Location often involves changes that are tightly coupled with the unpackaged software. In these cases, the package and unpackaged software must be updated together. Using one without the other can lead to compatibility issues.",
       "publishedAt": "2026-12-08T17:00:39.000Z"
+    },
+    {
+      "source": "Microsoft Developer Blogs",
+      "category": "Developer",
+      "title": "Why did Steve Ballmer&#039;s parody Windows 1.0 advertisement say \"except in Nebraska\" at the end?",
+      "link": "https://devblogs.microsoft.com/oldnewthing/20261208-00/?p=112938",
+      "summary": "At the end of the fake \"Crazy Eddie\"-style advertisement for Windows 1.0, Steve Ballmer dramatically adds \"except in Nebraska.\" What's that all about? This is another referen",
+      "publishedAt": "2026-12-08T15:00:00.000Z"
     },
     {
       "source": "Microsoft Developer Blogs",
