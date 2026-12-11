@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-11T12:06:08.981Z",
-  "itemCount": 1946,
+  "generatedAt": "2026-12-11T18:05:29.313Z",
+  "itemCount": 1950,
   "sources": [
     {
       "name": "Azure Updates",
@@ -43,6 +43,30 @@
       "publishedAt": "2026-12-15T17:00:00.000Z"
     },
     {
+      "source": "Microsoft Developer Blogs",
+      "category": "Developer",
+      "title": "Trusted agents need trusted content: what&#039;s new in Azure Document Intelligence and Content Understanding",
+      "link": "https://devblogs.microsoft.com/foundry/trusted-agents-need-trusted-content-whats-new-in-azure-document-intelligence-and-content-understanding",
+      "summary": "Trusted agents need trusted content. Azure Document Intelligence and Content Understanding gives your agents and apps a knowledge extraction system that reads every page reliably at scale, follows your schema, traces every value to its source and scores its own confidence.",
+      "publishedAt": "2026-12-11T17:05:24.000Z"
+    },
+    {
+      "source": "Microsoft Security Blog",
+      "category": "Security",
+      "title": "ShadowWraith &#038; FrostyMorph: Reverse engineering Secret Blizzard’s .NET arsenal",
+      "link": "https://www.microsoft.com/en-us/security/blog/2026/12/11/shadowwraith-frostymorph-reverse-engineering-secret-blizzards-net-arsenal/",
+      "summary": "To support their objective of gaining long-term access to target systems for intelligence collection, Russian state actor Secret Blizzard extensively uses sophisticated custom .NET-based espionage frameworks that incorporate modular architectures, layered communications, and custom obfuscation to maintain persistence and increase the complexity of analysis and detection.",
+      "publishedAt": "2026-12-11T17:00:00.000Z"
+    },
+    {
+      "source": "Microsoft Developer Blogs",
+      "category": "Developer",
+      "title": "Reduce PAT usage in Azure DevOps: 2026 refresh",
+      "link": "https://devblogs.microsoft.com/devops/reduce-pat-usage-in-azure-devops-2026-refresh",
+      "summary": "Refreshed guidance: This post updates Reducing personal access token (PAT) usage across Azure DevOps from January 2025. Since then, the organization policy previewed in that post has shipped, so administrators can now",
+      "publishedAt": "2026-12-11T15:19:49.000Z"
+    },
+    {
       "source": "Microsoft Security Blog",
       "category": "Security",
       "title": "From first alert to verified outcome: How to operationalize Microsoft Perception",
@@ -81,6 +105,14 @@
       "link": "https://devblogs.microsoft.com/agent-framework/freehand-with-maf",
       "summary": "Most coding agents come with a growing collection of tools, reminders, and workflow rules. Freehand, a project from Microsoft researchers, asks how much of that machinery a capable model actually needs. Its ans",
       "publishedAt": "2026-12-10T15:15:07.000Z"
+    },
+    {
+      "source": "Microsoft Developer Blogs",
+      "category": "Developer",
+      "title": "What happens when you set a local value on a XAML property that has a binding?",
+      "link": "https://devblogs.microsoft.com/oldnewthing/20261210-00/?p=112942",
+      "summary": "After you create a XAML binding (either a classic metadata-based binding via {Binding} or a compile-time binding via {x:Bind}), if you set an explicit local value on the bound property, that local value overwrites the binding. Sort of. The catch is that your explicitly-set local value might later be",
+      "publishedAt": "2026-12-10T15:00:00.000Z"
     },
     {
       "source": "Microsoft Developer Blogs",
