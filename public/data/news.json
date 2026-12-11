@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-10T18:04:09.657Z",
-  "itemCount": 1927,
+  "generatedAt": "2026-12-11T00:12:17.800Z",
+  "itemCount": 1928,
   "sources": [
     {
       "name": "Azure Updates",
@@ -34,6 +34,14 @@
     }
   ],
   "items": [
+    {
+      "source": "Microsoft Security Blog",
+      "category": "Security",
+      "title": "From first alert to verified outcome: How to operationalize Microsoft Perception",
+      "link": "https://techcommunity.microsoft.com/blog/perception-blog/from-first-alert-to-verified-outcome-how-to-operationalize-microsoft-perception/4580424",
+      "summary": "How to operationalize Microsoft Perception in five steps: get ready, start with your SOC, expand into proactive protection, validate your first week, and measure impact.",
+      "publishedAt": "2026-12-10T20:37:18.000Z"
+    },
     {
       "source": "Azure Updates",
       "category": "Azure",
