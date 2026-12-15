@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-14T18:05:44.017Z",
-  "itemCount": 1952,
+  "generatedAt": "2026-12-15T00:12:11.862Z",
+  "itemCount": 1954,
   "sources": [
     {
       "name": "Azure Updates",
@@ -41,6 +41,22 @@
       "link": "https://devblogs.microsoft.com/vscode-blog/visual-studio-code-1.151-(insiders)",
       "summary": "Learn what's new in Visual Studio Code 1.151 (Insiders) Read the full article",
       "publishedAt": "2026-12-15T17:00:00.000Z"
+    },
+    {
+      "source": "Microsoft Security Blog",
+      "category": "Security",
+      "title": "Agentic offensive framework used in software supply chain attack affecting hundreds",
+      "link": "https://www.microsoft.com/en-us/security/blog/2026/12/14/agentic-offensive-framework-used-software-supply-chain-attack-affecting-hundreds/",
+      "summary": "Signs of AI-agent operation surface in Stealer, a credential stealer delivered through a trusted diagnostic software updater. Learn how agentic naming patterns appear across the attack chain and how to detect, contain, and recover with Microsoft Defender.",
+      "publishedAt": "2026-12-14T18:45:07.000Z"
+    },
+    {
+      "source": "Azure Updates",
+      "category": "Azure",
+      "title": "[Launched] Generally Available: Azure Database for PostgreSQL storage autogrow for Premium SSD v2",
+      "link": "https://azure.microsoft.com/updates?id=580100",
+      "summary": "Azure Database for PostgreSQL now offers storage autogrow for Premium SSD v2, helping you accommodate growing data volumes without manually resizing storage or interrupting your workload. Unlike Premium SSD, which doubles storage capacity with each automa",
+      "publishedAt": "2026-12-14T18:39:50.000Z"
     },
     {
       "source": "Microsoft Security Blog",
