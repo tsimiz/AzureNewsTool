@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-15T00:12:11.862Z",
-  "itemCount": 1954,
+  "generatedAt": "2026-12-15T06:08:15.156Z",
+  "itemCount": 1955,
   "sources": [
     {
       "name": "Azure Updates",
@@ -57,6 +57,14 @@
       "link": "https://azure.microsoft.com/updates?id=580100",
       "summary": "Azure Database for PostgreSQL now offers storage autogrow for Premium SSD v2, helping you accommodate growing data volumes without manually resizing storage or interrupting your workload. Unlike Premium SSD, which doubles storage capacity with each automa",
       "publishedAt": "2026-12-14T18:39:50.000Z"
+    },
+    {
+      "source": "Azure Blog",
+      "category": "Azure",
+      "title": "The path from AI spend to AI value runs through your infrastructure",
+      "link": "https://azure.microsoft.com/en-us/blog/the-path-from-ai-spend-to-ai-value-runs-through-your-infrastructure/",
+      "summary": "At Ignite, Microsoft introduced capabilities across the stack to help organizations manage AI investment.",
+      "publishedAt": "2026-12-14T17:00:00.000Z"
     },
     {
       "source": "Microsoft Security Blog",
