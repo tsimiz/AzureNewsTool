@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-16T00:11:04.497Z",
-  "itemCount": 1973,
+  "generatedAt": "2026-12-16T06:05:54.163Z",
+  "itemCount": 1974,
   "sources": [
     {
       "name": "Azure Updates",
@@ -177,6 +177,14 @@
       "link": "https://devblogs.microsoft.com/foundry/plugin-for-microsoft-foundry-is-now-generally-available-in-the-github-copilot-app",
       "summary": "Start from a scenario, build your agent with Copilot, then test and deploy it to Foundry Agent Service—with the Foundry canvas alongside the conversation where you work. The plugin for Microsoft Foundry",
       "publishedAt": "2026-12-14T16:00:18.000Z"
+    },
+    {
+      "source": "Power Platform Blog",
+      "category": "Power Platform",
+      "title": "Use Application Insights for Monitoring Power Pages Server Activity (Preview)",
+      "link": "https://www.microsoft.com/en-us/power-platform/blog/power-pages/use-application-insights-for-monitoring-power-pages-server-activity-preview/",
+      "summary": "When a website experiences errors or slow performance, administrators and developers need visibility into server-side activity to quickly identify issues, understand their root causes, and improve site reliability. We&#8217;re introducing Application Insights integration for Power Pages in preview.",
+      "publishedAt": "2026-12-14T15:00:48.000Z"
     },
     {
       "source": "Microsoft Developer Blogs",
