@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-15T18:05:56.246Z",
-  "itemCount": 1955,
+  "generatedAt": "2026-12-16T00:11:04.497Z",
+  "itemCount": 1973,
   "sources": [
     {
       "name": "Azure Updates",
@@ -37,10 +37,106 @@
     {
       "source": "Microsoft Developer Blogs",
       "category": "Developer",
+      "title": "Visual Studio Code 1.152 (Insiders)",
+      "link": "https://devblogs.microsoft.com/vscode-blog/visual-studio-code-1.152-(insiders)",
+      "summary": "Learn what's new in Visual Studio Code 1.152 (Insiders) Read the full article",
+      "publishedAt": "2027-01-06T17:00:00.000Z"
+    },
+    {
+      "source": "Microsoft Developer Blogs",
+      "category": "Developer",
+      "title": "Designing Model-Driven Apps for ALM from Day One",
+      "link": "https://devblogs.microsoft.com/powerplatform/designing-model-driven-apps-for-alm-from-day-one",
+      "summary": "Ten practical architecture principles for making model-driven apps deployable, configurable, secure, and upgradeable before the first production release. Most model-driven apps begin with a problem, not an enterprise ALM program. Someone creates tables, forms, views, an app, and perhaps a flow. Then the application becomes",
+      "publishedAt": "2026-12-15T20:57:51.000Z"
+    },
+    {
+      "source": "Microsoft Security Blog",
+      "category": "Security",
+      "title": "Microsoft named an Overall Leader in the KuppingerCole Analysts Leadership Compass AI-SPM 2026",
+      "link": "https://www.microsoft.com/en-us/security/blog/2026/12/15/microsoft-named-an-overall-leader-in-the-kuppingercole-analysts-leadership-compass-ai-spm-2026/",
+      "summary": "Discover how Microsoft is helping organizations manage AI security risks across agents, identities, sensitive data, and cloud environments, following its recognition in the KuppingerCole Leadership Compass for AI-SPM.",
+      "publishedAt": "2026-12-15T19:15:00.000Z"
+    },
+    {
+      "source": "Azure Updates",
+      "category": "Azure",
+      "title": "[Launched] Generally Available: Measure Synchronization Lag for Azure SQL Database Geo Replicas in the Azure Portal",
+      "link": "https://azure.microsoft.com/updates?id=583252",
+      "summary": "Use the *replication_lag_seconds* metric in Azure Monitor to determine the length of time a secondary lags behind the primary database.Learn more.",
+      "publishedAt": "2026-12-15T19:03:39.000Z"
+    },
+    {
+      "source": "Microsoft Developer Blogs",
+      "category": "Developer",
+      "title": "Introducing IDecisionClient (experimental): Ask AI models for decisions in .NET",
+      "link": "https://devblogs.microsoft.com/dotnet/decisions-dotnet-preview",
+      "summary": "Many of the requests apps send to AI don't ask for text. They ask for a decision, like routing a ticket, flagging a return, or approving an expense. When the input is unstructured, such as an email or a screenshot, that decision is hard to write as code. A chat model can return it as structured output, but you get back a single generated an",
+      "publishedAt": "2026-12-15T18:05:00.000Z"
+    },
+    {
+      "source": "Microsoft Developer Blogs",
+      "category": "Developer",
+      "title": "Microsoft Entra ID in Aspire 17: No secrets, no hard-coded redirect URIs",
+      "link": "https://devblogs.microsoft.com/aspire/aspire-entra-id-integration",
+      "summary": "Adding Microsoft Entra ID sign-in to an app has never been a one-step process. You open the Microsoft Entra admin center and create an app registration. You copy the tenant ID and client ID into your app's configuration. You create a client secret, paste it into user secrets, and put a reminder on your calendar for when it expires. Then you",
+      "publishedAt": "2026-12-15T18:05:00.000Z"
+    },
+    {
+      "source": "Microsoft Developer Blogs",
+      "category": "Developer",
+      "title": "CI/CD for prompt agents in Microsoft Foundry",
+      "link": "https://devblogs.microsoft.com/foundry/cicd-for-microsoft-foundry-prompt-agents",
+      "summary": "CI/CD for prompt agents in Microsoft Foundry lets you review changes in Git, deploy with GitHub Actions, and test a version before it goes live. The playground is a good place to try a prompt or add a tool. But when your team needs to review a change or roll back a bad update, keep the agent definition in Git alongside the app that uses it.",
+      "publishedAt": "2026-12-15T17:00:08.000Z"
+    },
+    {
+      "source": "Microsoft Developer Blogs",
+      "category": "Developer",
+      "title": "PackageOperationPriority",
+      "link": "https://devblogs.microsoft.com/insidemsix/packageoperationpriority",
+      "summary": "The deployment engine places deployment requests into an internal queue. Callers cannot directly control the order in which requests are processed. Requests are often processed in submission order. However, the deployment engine may adjust scheduling based on its internal priorities and system requirements. Callers cannot control qu",
+      "publishedAt": "2026-12-15T17:00:03.000Z"
+    },
+    {
+      "source": "Microsoft Developer Blogs",
+      "category": "Developer",
       "title": "Visual Studio Code 1.151 (Insiders)",
       "link": "https://devblogs.microsoft.com/vscode-blog/visual-studio-code-1.151-(insiders)",
       "summary": "Learn what's new in Visual Studio Code 1.151 (Insiders) Read the full article",
       "publishedAt": "2026-12-15T17:00:00.000Z"
+    },
+    {
+      "source": "Microsoft Developer Blogs",
+      "category": "Developer",
+      "title": "Visual Studio Code 1.151",
+      "link": "https://devblogs.microsoft.com/vscode-blog/visual-studio-code-1.151",
+      "summary": "Learn what's new in Visual Studio Code 1.151 Read the full article",
+      "publishedAt": "2026-12-15T17:00:00.000Z"
+    },
+    {
+      "source": "Microsoft Developer Blogs",
+      "category": "Developer",
+      "title": "Visual Studio Code 1.151 (Insiders)",
+      "link": "https://devblogs.microsoft.com/external-blogs/visual-studio-code-1-151-insiders",
+      "summary": "Learn what's new in Visual Studio Code 1.151 (Insiders) Read the full article",
+      "publishedAt": "2026-12-15T17:00:00.000Z"
+    },
+    {
+      "source": "Microsoft Developer Blogs",
+      "category": "Developer",
+      "title": "Secure by design: Stay in control of ISV app access - Part 2",
+      "link": "https://devblogs.microsoft.com/microsoft365dev/secure-by-design-stay-in-control-of-isv-app-access-part-2",
+      "summary": "With this three-part Secure by design series, we do a deep dive into how SharePoint Embedded is designed so that the",
+      "publishedAt": "2026-12-15T14:00:30.000Z"
+    },
+    {
+      "source": "Microsoft Developer Blogs",
+      "category": "Developer",
+      "title": "Foundry Local and ONNX Runtime repository update",
+      "link": "https://devblogs.microsoft.com/foundry/foundry-local-repository-update",
+      "summary": "Foundry Local and ONNX Runtime repository update On November 17, 2026, we made the Foundry Local, ONNX Runtime, ONNX Runtime GenAI, and",
+      "publishedAt": "2026-12-15T02:05:21.000Z"
     },
     {
       "source": "Microsoft Security Blog",
@@ -59,12 +155,52 @@
       "publishedAt": "2026-12-14T18:39:50.000Z"
     },
     {
+      "source": "Microsoft Developer Blogs",
+      "category": "Developer",
+      "title": "Gophers, meet Aspire: the Go AppHost",
+      "link": "https://devblogs.microsoft.com/aspire/aspire-go-apphost",
+      "summary": "Go turned 17 on November 10, 2026. (Happy belated birthday! 🎂) Seventeen years in, 91% of respondents to the 2025 Go Developer Survey said they're satisfied working with Go, and nearly two-thirds said very satisfied. Ask why, and you hear abou",
+      "publishedAt": "2026-12-14T18:00:00.000Z"
+    },
+    {
       "source": "Azure Blog",
       "category": "Azure",
       "title": "The path from AI spend to AI value runs through your infrastructure",
       "link": "https://azure.microsoft.com/en-us/blog/the-path-from-ai-spend-to-ai-value-runs-through-your-infrastructure/",
       "summary": "At Ignite, Microsoft introduced capabilities across the stack to help organizations manage AI investment.",
       "publishedAt": "2026-12-14T17:00:00.000Z"
+    },
+    {
+      "source": "Microsoft Developer Blogs",
+      "category": "Developer",
+      "title": "Plugin for Microsoft Foundry is now generally available in the GitHub Copilot app",
+      "link": "https://devblogs.microsoft.com/foundry/plugin-for-microsoft-foundry-is-now-generally-available-in-the-github-copilot-app",
+      "summary": "Start from a scenario, build your agent with Copilot, then test and deploy it to Foundry Agent Service—with the Foundry canvas alongside the conversation where you work. The plugin for Microsoft Foundry",
+      "publishedAt": "2026-12-14T16:00:18.000Z"
+    },
+    {
+      "source": "Microsoft Developer Blogs",
+      "category": "Developer",
+      "title": "Why didn&#039;t Explorer automatically clean up broken notification icons?",
+      "link": "https://devblogs.microsoft.com/oldnewthing/20261214-00/?p=112949",
+      "summary": "It is a well-known quirk of Windows that if a program exits without cleaning up its notification icon, the notification icon remains visible (either in the primary notification area or in the overflow flyout) until you move the mouse over the icon, at which point is vanishes. Why doesn't Explorer just clean them up automatically?",
+      "publishedAt": "2026-12-14T15:00:00.000Z"
+    },
+    {
+      "source": "Microsoft Developer Blogs",
+      "category": "Developer",
+      "title": "GitHub Copilot meets Microsoft IQ!",
+      "link": "https://devblogs.microsoft.com/microsoft365dev/github-copilot-meets-microsoft-iq",
+      "summary": "What if your coding assistant understood not only your repository, but also the business behind it? Today, with Microsoft IQ, and Work IQ in particular, GitHub Copilot can securely bring requirements, conversations, and decisions stored in Microsoft 365 directly into an AI-assisted development session, while respecting your existing",
+      "publishedAt": "2026-12-14T10:36:31.000Z"
+    },
+    {
+      "source": "Microsoft Developer Blogs",
+      "category": "Developer",
+      "title": "Year in Review: Azure Cosmos DB in 2026",
+      "link": "https://devblogs.microsoft.com/cosmosdb/year-in-review-azure-cosmos-db-in-2026",
+      "summary": "2026 was a big year for Azure Cosmos DB. We published 88 posts on this blog, took 17 capabilities to general availability, and opened more than a dozen new previews. Along the way we met many of you at Azure Cosmos DB Conf in April, Microsoft Build in June, both FabCons (Atlanta and Barcelona), and Microsoft Ignite in November. This post pu",
+      "publishedAt": "2026-12-12T05:12:01.000Z"
     },
     {
       "source": "Microsoft Security Blog",
@@ -105,6 +241,14 @@
       "link": "https://devblogs.microsoft.com/devops/reduce-pat-usage-in-azure-devops-2026-refresh",
       "summary": "Refreshed guidance: This post updates Reducing personal access token (PAT) usage across Azure DevOps from January 2025. Since then, the organization policy previewed in that post has shipped, so administrators can now",
       "publishedAt": "2026-12-11T15:19:49.000Z"
+    },
+    {
+      "source": "Microsoft Developer Blogs",
+      "category": "Developer",
+      "title": "How can I hook the Paste operation in Windows Explorer?",
+      "link": "https://devblogs.microsoft.com/oldnewthing/20261211-00/?p=112945",
+      "summary": "A customer wanted to know how to hook the Paste operation in Windows Explorer. This is an unusual request. We asked for more details about what they were trying to do. They explained that the user copied some content from a remote server, and when the user goes to File Explorer and selects Paste, they want to connect back to",
+      "publishedAt": "2026-12-11T15:00:00.000Z"
     },
     {
       "source": "Microsoft Security Blog",
