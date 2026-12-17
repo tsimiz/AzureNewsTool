@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-17T06:06:37.587Z",
-  "itemCount": 1978,
+  "generatedAt": "2026-12-17T12:04:39.632Z",
+  "itemCount": 1979,
   "sources": [
     {
       "name": "Azure Updates",
@@ -41,6 +41,14 @@
       "link": "https://devblogs.microsoft.com/vscode-blog/visual-studio-code-1.152-(insiders)",
       "summary": "Learn what's new in Visual Studio Code 1.152 (Insiders) Read the full article",
       "publishedAt": "2027-01-06T17:00:00.000Z"
+    },
+    {
+      "source": "Azure Blog",
+      "category": "Azure",
+      "title": "Sovereignty you can verify: How Microsoft and Intel® build trust into every layer",
+      "link": "https://azure.microsoft.com/en-us/blog/sovereignty-you-can-verify-how-microsoft-and-intel-build-trust-into-every-layer/",
+      "summary": "AI has expanded digital sovereignty beyond where data lives. Learn how Microsoft Sovereign Cloud and Intel help organizations apply the right control to every workload and verify that control is working, from silicon to cloud.",
+      "publishedAt": "2026-12-16T21:00:00.000Z"
     },
     {
       "source": "Microsoft Developer Blogs",
