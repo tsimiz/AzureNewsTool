@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-17T12:04:39.632Z",
-  "itemCount": 1979,
+  "generatedAt": "2026-12-17T18:03:57.793Z",
+  "itemCount": 1981,
   "sources": [
     {
       "name": "Azure Updates",
@@ -41,6 +41,22 @@
       "link": "https://devblogs.microsoft.com/vscode-blog/visual-studio-code-1.152-(insiders)",
       "summary": "Learn what's new in Visual Studio Code 1.152 (Insiders) Read the full article",
       "publishedAt": "2027-01-06T17:00:00.000Z"
+    },
+    {
+      "source": "Azure Updates",
+      "category": "Azure",
+      "title": "[In preview] Public Preview: Change Data Capture (CDC) for Azure Database for PostgreSQL elastic clusters",
+      "link": "https://azure.microsoft.com/updates?id=571509",
+      "summary": "CDC is now available in public preview for elastic clusters in Azure Database for PostgreSQL. You can capture and stream inserts, updates, and deletes from distributed PostgreSQL tables, enabling downstream systems to process incremental changes without r",
+      "publishedAt": "2026-12-17T16:34:18.000Z"
+    },
+    {
+      "source": "Power Platform Blog",
+      "category": "Power Platform",
+      "title": "Introducing near real-time data refresh for Power Pages",
+      "link": "https://www.microsoft.com/en-us/power-platform/blog/power-pages/introducing-near-real-time-data-refresh-for-power-pages/",
+      "summary": "Keeping information up to date is essential for delivering seamless digital experiences. When data changes in Dataverse, customers and partners interacting with your Power Pages website expect to see those updates without unnecessary delays. We&#8217;re introducing near-real-time server-side cache invalidation for Power Pages to close this gap for changes made outside the website.",
+      "publishedAt": "2026-12-17T08:49:20.000Z"
     },
     {
       "source": "Azure Blog",
