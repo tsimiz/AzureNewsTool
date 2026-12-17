@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-16T18:04:46.482Z",
-  "itemCount": 1974,
+  "generatedAt": "2026-12-17T00:08:51.340Z",
+  "itemCount": 1978,
   "sources": [
     {
       "name": "Azure Updates",
@@ -41,6 +41,30 @@
       "link": "https://devblogs.microsoft.com/vscode-blog/visual-studio-code-1.152-(insiders)",
       "summary": "Learn what's new in Visual Studio Code 1.152 (Insiders) Read the full article",
       "publishedAt": "2027-01-06T17:00:00.000Z"
+    },
+    {
+      "source": "Microsoft Developer Blogs",
+      "category": "Developer",
+      "title": "Ignite 2026 recap: building AI agents that work with your team",
+      "link": "https://devblogs.microsoft.com/microsoft365dev/ignite-2026-recap-building-ai-agents-that-work-with-your-team",
+      "summary": "At Microsoft Ignite 2026, Natalie, Umang and Ricky from the Teams Agent Platform team showed what developers can build when AI agents work as teammates in Microsoft Teams, inside the conversations where teams make decisions and get work done. For the full list of announcements, read the",
+      "publishedAt": "2026-12-16T19:48:10.000Z"
+    },
+    {
+      "source": "Microsoft Developer Blogs",
+      "category": "Developer",
+      "title": "PIX 2612.15: Intel support for DirectX Dump Files, BVH export on AMD, and LinAlg matrices",
+      "link": "https://devblogs.microsoft.com/pix/pix-2612-15",
+      "summary": "Today we released PIX 2612.15, which you can download here. This release adds support for analyzing DirectX Dump Files from Intel GPUs, adds the ability to export Acceleration Structures from PIX into AMD's BVH viewer tool AMD Radeon Raytracing Analyzer (RRA)s, and, as we promised in P",
+      "publishedAt": "2026-12-16T18:51:22.000Z"
+    },
+    {
+      "source": "Microsoft Developer Blogs",
+      "category": "Developer",
+      "title": "What is Microsoft Web IQ? Web grounding powering ChatGPT, Mistral and Copilot",
+      "link": "https://devblogs.microsoft.com/webiq/what-is-microsoft-web-iq",
+      "summary": "What is Microsoft Web IQ? Microsoft Web IQ is a suite of AI-native web search and grounding APIs that gives LLMs, AI agents and applications access to current, relevant web information. Your agent sends a question",
+      "publishedAt": "2026-12-16T16:47:27.000Z"
     },
     {
       "source": "Microsoft Developer Blogs",
@@ -121,6 +145,14 @@
       "link": "https://devblogs.microsoft.com/external-blogs/visual-studio-code-1-151-insiders",
       "summary": "Learn what's new in Visual Studio Code 1.151 (Insiders) Read the full article",
       "publishedAt": "2026-12-15T17:00:00.000Z"
+    },
+    {
+      "source": "Microsoft Developer Blogs",
+      "category": "Developer",
+      "title": "The case of the bug that caused network cards to catch fire, literally",
+      "link": "https://devblogs.microsoft.com/oldnewthing/20261215-00/?p=112952",
+      "summary": "In a discussion of favorite bugs, someone brought up the case of the network card that caught fire. A developer came into the administrative assistant's office in the late 1990s. Developer: \"I need you to get me ten of this laptop, this specific model, as well as ten of this specific PCMCIA network card. And I kind of need t",
+      "publishedAt": "2026-12-15T15:00:00.000Z"
     },
     {
       "source": "Microsoft Developer Blogs",
