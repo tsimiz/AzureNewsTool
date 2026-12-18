@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-18T00:09:33.235Z",
-  "itemCount": 1984,
+  "generatedAt": "2026-12-18T06:05:57.781Z",
+  "itemCount": 1985,
   "sources": [
     {
       "name": "Azure Updates",
@@ -65,6 +65,14 @@
       "link": "https://azure.microsoft.com/updates?id=583435",
       "summary": "A new agent skill for GitHub Copilot, Claude Code, Codex, and Cursor migrates .NET applications from System.Data.SqlClient to Microsoft.Data.SqlClient, or upgrades older Microsoft.Data.SqlClient versions. It builds a baseline, maps release-note changes to",
       "publishedAt": "2026-12-17T18:17:28.000Z"
+    },
+    {
+      "source": "Azure Blog",
+      "category": "Azure",
+      "title": "Inside the AI datacenter: How Microsoft and NVIDIA engineer for scale",
+      "link": "https://azure.microsoft.com/en-us/blog/inside-the-ai-datacenter-how-microsoft-and-nvidia-engineer-for-scale/",
+      "summary": "Delivering at scale in the next era of AI relies on purpose-built compute, networking, and datacenter design.",
+      "publishedAt": "2026-12-17T17:00:00.000Z"
     },
     {
       "source": "Azure Updates",
