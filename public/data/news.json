@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-18T12:05:06.186Z",
-  "itemCount": 1985,
+  "generatedAt": "2026-12-18T18:05:09.096Z",
+  "itemCount": 1987,
   "sources": [
     {
       "name": "Azure Updates",
@@ -41,6 +41,22 @@
       "link": "https://devblogs.microsoft.com/vscode-blog/visual-studio-code-1.152-(insiders)",
       "summary": "Learn what's new in Visual Studio Code 1.152 (Insiders) Read the full article",
       "publishedAt": "2027-01-06T17:00:00.000Z"
+    },
+    {
+      "source": "Microsoft Security Blog",
+      "category": "Security",
+      "title": "Accelerating the transition to stronger cryptography",
+      "link": "https://www.microsoft.com/en-us/security/blog/2026/12/18/accelerating-the-transition-to-stronger-cryptography/",
+      "summary": "The move to post-quantum cryptography will be one of the most consequential security transitions our industry has faced.",
+      "publishedAt": "2026-12-18T17:00:00.000Z"
+    },
+    {
+      "source": "Microsoft Security Blog",
+      "category": "Security",
+      "title": "MDASH helps teams strengthen cryptography in source code",
+      "link": "https://www.microsoft.com/en-us/security/blog/2026/12/18/mdash-helps-teams-strengthen-cryptography-in-source-code/",
+      "summary": "New cryptographic detection in MDASH helps teams strengthen cryptography in source code, understand the security impact, and plan the transition to post-quantum cryptography.",
+      "publishedAt": "2026-12-18T17:00:00.000Z"
     },
     {
       "source": "Microsoft Security Blog",
