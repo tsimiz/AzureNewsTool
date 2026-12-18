@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-17T18:03:57.793Z",
-  "itemCount": 1981,
+  "generatedAt": "2026-12-18T00:09:33.235Z",
+  "itemCount": 1984,
   "sources": [
     {
       "name": "Azure Updates",
@@ -41,6 +41,30 @@
       "link": "https://devblogs.microsoft.com/vscode-blog/visual-studio-code-1.152-(insiders)",
       "summary": "Learn what's new in Visual Studio Code 1.152 (Insiders) Read the full article",
       "publishedAt": "2027-01-06T17:00:00.000Z"
+    },
+    {
+      "source": "Microsoft Security Blog",
+      "category": "Security",
+      "title": "How Project Hyenas found a missing reference in ksmbd",
+      "link": "https://www.microsoft.com/en-us/security/blog/2026/12/17/hyenas-found-missing-reference-ksmbd/",
+      "summary": "Microsoft researchers used Project Hyenas to identify and validate a use-after-free vulnerability in the Linux kernel's SMB server.",
+      "publishedAt": "2026-12-17T21:07:16.000Z"
+    },
+    {
+      "source": "Azure Updates",
+      "category": "Azure",
+      "title": "[Launched] Generally Available: Service Tags for Inbound Access Rules in network security perimeter",
+      "link": "https://azure.microsoft.com/updates?id=583641",
+      "summary": "Announcing the GA of 'Service Tags as inbound rules' support for third-party (3P) customers in Azure network security perimeter. Service Tags support for Third-Party (3P) resources in Azure network security perimeter is now generally available. This capab",
+      "publishedAt": "2026-12-17T19:46:21.000Z"
+    },
+    {
+      "source": "Azure Updates",
+      "category": "Azure",
+      "title": "[Launched] Generally Available: SqlClient | AI Skill for SDS to MDS migration and MDS to latest MDS",
+      "link": "https://azure.microsoft.com/updates?id=583435",
+      "summary": "A new agent skill for GitHub Copilot, Claude Code, Codex, and Cursor migrates .NET applications from System.Data.SqlClient to Microsoft.Data.SqlClient, or upgrades older Microsoft.Data.SqlClient versions. It builds a baseline, maps release-note changes to",
+      "publishedAt": "2026-12-17T18:17:28.000Z"
     },
     {
       "source": "Azure Updates",
