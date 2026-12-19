@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-18T18:05:09.096Z",
-  "itemCount": 1987,
+  "generatedAt": "2026-12-19T00:08:48.290Z",
+  "itemCount": 1988,
   "sources": [
     {
       "name": "Azure Updates",
@@ -41,6 +41,14 @@
       "link": "https://devblogs.microsoft.com/vscode-blog/visual-studio-code-1.152-(insiders)",
       "summary": "Learn what's new in Visual Studio Code 1.152 (Insiders) Read the full article",
       "publishedAt": "2027-01-06T17:00:00.000Z"
+    },
+    {
+      "source": "Azure Updates",
+      "category": "Azure",
+      "title": "[Launched] Generally Available: Azure Databricks Private network gateway",
+      "link": "https://azure.microsoft.com/updates?id=583590",
+      "summary": "Private network gateway for Azure Databricks is now generally available. It connects Azure Databricks serverless compute to resources in a customer's virtual network (VNet), and to networks connected to it, through a single managed gateway. Customers can",
+      "publishedAt": "2026-12-18T18:22:05.000Z"
     },
     {
       "source": "Microsoft Security Blog",
