@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-19T00:08:48.290Z",
-  "itemCount": 1988,
+  "generatedAt": "2026-12-19T06:05:47.093Z",
+  "itemCount": 1991,
   "sources": [
     {
       "name": "Azure Updates",
@@ -43,12 +43,28 @@
       "publishedAt": "2027-01-06T17:00:00.000Z"
     },
     {
+      "source": "Power Platform Blog",
+      "category": "Power Platform",
+      "title": "Make space for smarter AI: curate, clean, and optimize your Dataverse data",
+      "link": "https://www.microsoft.com/en-us/power-platform/blog/2026/12/18/curate-clean-optimize-dataverse-data/",
+      "summary": "Dataverse storage for agent activity. Choose actions that match your data's purpose. Three choices: keep data needed for active work, retain required history, or remove data with no remaining business or compliance need.",
+      "publishedAt": "2026-12-18T19:41:42.000Z"
+    },
+    {
       "source": "Azure Updates",
       "category": "Azure",
       "title": "[Launched] Generally Available: Azure Databricks Private network gateway",
       "link": "https://azure.microsoft.com/updates?id=583590",
       "summary": "Private network gateway for Azure Databricks is now generally available. It connects Azure Databricks serverless compute to resources in a customer's virtual network (VNet), and to networks connected to it, through a single managed gateway. Customers can",
       "publishedAt": "2026-12-18T18:22:05.000Z"
+    },
+    {
+      "source": "Azure Blog",
+      "category": "Azure",
+      "title": "Strengthening security through modernization",
+      "link": "https://azure.microsoft.com/en-us/blog/strengthening-security-through-modernization/",
+      "summary": "Microsoft is accelerating transition to post-quantum cryptography (PQC) across our products and services and working with the industry on standards that protect us all.",
+      "publishedAt": "2026-12-18T17:00:25.000Z"
     },
     {
       "source": "Microsoft Security Blog",
@@ -65,6 +81,14 @@
       "link": "https://www.microsoft.com/en-us/security/blog/2026/12/18/mdash-helps-teams-strengthen-cryptography-in-source-code/",
       "summary": "New cryptographic detection in MDASH helps teams strengthen cryptography in source code, understand the security impact, and plan the transition to post-quantum cryptography.",
       "publishedAt": "2026-12-18T17:00:00.000Z"
+    },
+    {
+      "source": "Power Platform Blog",
+      "category": "Power Platform",
+      "title": "Power Platform Git integration support for Power Pages",
+      "link": "https://www.microsoft.com/en-us/power-platform/blog/power-pages/power-platform-git-integration-support-for-power-pages/",
+      "summary": "We&#8217;re excited to announce the general availability of Power Platform Git integration for Power Pages. You can connect a Power Pages site in the development environment to an Azure DevOps Git repository, then commit site changes and pull your teammates&#8217; work from the Source control page of a solution.",
+      "publishedAt": "2026-12-18T12:27:02.000Z"
     },
     {
       "source": "Microsoft Security Blog",
