@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-19T18:04:05.607Z",
-  "itemCount": 1991,
+  "generatedAt": "2026-12-20T00:09:22.178Z",
+  "itemCount": 1992,
   "sources": [
     {
       "name": "Azure Updates",
@@ -361,6 +361,14 @@
       "link": "https://www.microsoft.com/en-us/security/blog/2026/12/11/critical-asp-net-iis-vulnerabilities-exploitation-mitigation-microsoft-defender-guidance/",
       "summary": "Microsoft is tracking active exploitation of CVE-2026-142748 (ASP.NET on .NET Framework) and CVE-2026-105519 (IIS). Learn how the attacks work and how to patch, investigate, and detect them with Microsoft Defender.",
       "publishedAt": "2026-12-11T21:40:18.000Z"
+    },
+    {
+      "source": "Microsoft 365 Blog",
+      "category": "Microsoft 365",
+      "title": "Every business needs AI FinOps. Here&#8217;s what to look for.",
+      "link": "https://www.linkedin.com/pulse/every-business-needs-ai-finops-heres-what-look-jared-spataro-i5unc/",
+      "summary": "Subscriptions are easy to budget for. Agents doing multi-step work aren't—and that's the spend leaders need new tools to manage.",
+      "publishedAt": "2026-12-11T18:45:59.000Z"
     },
     {
       "source": "Microsoft Developer Blogs",
