@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-21T18:04:18.246Z",
-  "itemCount": 1993,
+  "generatedAt": "2026-12-22T00:09:27.252Z",
+  "itemCount": 2015,
   "sources": [
     {
       "name": "Azure Updates",
@@ -43,12 +43,76 @@
       "publishedAt": "2027-01-06T17:00:00.000Z"
     },
     {
+      "source": "Microsoft Developer Blogs",
+      "category": "Developer",
+      "title": "Azure Functions Hosted Skills, Meet The Squish",
+      "link": "https://devblogs.microsoft.com/blog/azure-functions-hosted-skills",
+      "summary": "Have you ever checked out a piece of new tech and were like ... \"Whoa - this is rad. I can't believe it can do all this!\" a minute passes \"But huh... I'm not sure when or what I'd use it for?\" Now the product team will probably hate me forever for saying this, but that's what I thought when I initially messed around with Azu",
+      "publishedAt": "2026-12-21T20:00:00.000Z"
+    },
+    {
+      "source": "Microsoft Developer Blogs",
+      "category": "Developer",
+      "title": "QR scanning, photo effects, and live filters in CameraView v9",
+      "link": "https://devblogs.microsoft.com/dotnet/whats-new-in-cameraview-v9",
+      "summary": "This is a guest post from Shaun Lawrence, a Microsoft MVP, speaker, and published author. He is a maintainer of the .NET MAUI Community Toolkit, Xamarin Community Toolkit, and Orbit game engine. CameraView in the .NET M",
+      "publishedAt": "2026-12-21T18:05:00.000Z"
+    },
+    {
+      "source": "Microsoft Developer Blogs",
+      "category": "Developer",
+      "title": "Secure by design: Share smart, govern with confidence with SharePoint Embedded - Part 3",
+      "link": "https://devblogs.microsoft.com/microsoft365dev/secure-by-design-share-smart-govern-with-confidence-with-sharepoint-embedded-part-3",
+      "summary": "With this three-part series, we do a deep dive into how SharePoint Embedded is designed so that the content an application stores for you lives inside your own Microsoft 365 tenant, under you",
+      "publishedAt": "2026-12-21T18:00:26.000Z"
+    },
+    {
+      "source": "Azure Updates",
+      "category": "Azure",
+      "title": "[Launched] Generally Available: Vector data type support in mssql-python",
+      "link": "https://azure.microsoft.com/updates?id=583697",
+      "summary": "mssql-python 1.20.0 adds native support for the SQL Server vector data type, including float32 and float16 vectors, bulk copy, and Arrow. Python applications can read and write embeddings natively instead of as JSON strings, giving them the foundation for",
+      "publishedAt": "2026-12-21T17:59:04.000Z"
+    },
+    {
+      "source": "Azure Updates",
+      "category": "Azure",
+      "title": "[Launched] Generally Available: Vector data type support in tedious for Node.js",
+      "link": "https://azure.microsoft.com/updates?id=583702",
+      "summary": "The tedious driver for Node.js now supports the SQL Server vector data type. Applications can send vector parameters and read vector columns natively, giving Node.js and TypeScript libraries the foundation to support vector search on Azure SQL Database an",
+      "publishedAt": "2026-12-21T17:58:24.000Z"
+    },
+    {
       "source": "Microsoft Security Blog",
       "category": "Security",
       "title": "Beyond ARTEX: What CyberStrikeAI teaches defenders about agentic offensive frameworks",
       "link": "https://www.microsoft.com/en-us/security/blog/2026/12/21/beyond-artex-what-cyberstrikeai-teaches-defenders-about-agentic-offensive-frameworks/",
       "summary": "CyberStrikeAI allows threat actors to execute familiar intrusion techniques with agentic speed and scale. Microsoft examines observed activity and defenses that limit exposure.",
       "publishedAt": "2026-12-21T16:48:41.000Z"
+    },
+    {
+      "source": "Microsoft Developer Blogs",
+      "category": "Developer",
+      "title": "Before coming up with a solution to a problem, make sure it&#039;s the right problem: Point clustering",
+      "link": "https://devblogs.microsoft.com/oldnewthing/20261221-00/?p=112968",
+      "summary": "Some time ago, there was a program that wanted to do point clustering on a map. They had a collection of points of interest that were being shown on a map, and they wanted to show each individual point when the map is zoomed in, but as the user zooms out, they want the points that overlap or are close to overlapping to be grouped into clust",
+      "publishedAt": "2026-12-21T15:00:00.000Z"
+    },
+    {
+      "source": "Microsoft Developer Blogs",
+      "category": "Developer",
+      "title": "Disable Preview Features on the Foundry Project API",
+      "link": "https://devblogs.microsoft.com/foundry/disable-preview-features-on-the-foundry-project-api",
+      "summary": "Microsoft Foundry resource administrators can now block preview calls to the Foundry project API. For teams that need to keep production or regulated workloads on GA capabilities, hiding previews in the portal isn't enough. Applications can still call preview APIs through SDKs, REST clients, or cus",
+      "publishedAt": "2026-12-18T23:55:03.000Z"
+    },
+    {
+      "source": "Microsoft Developer Blogs",
+      "category": "Developer",
+      "title": "Making Plural Words Singular in T-SQL",
+      "link": "https://devblogs.microsoft.com/azure-sql/tsql-singularize",
+      "summary": "It’s amazing how quickly a simple idea becomes an engineering problem once you need it to run fast and work reliably at scale. T-SQL is a programming language in its own right, but it has fewer ready-made helpers for working with text than you might be used to. Add the challenge of thinking in sets, and a five-minute task can turn into a day",
+      "publishedAt": "2026-12-18T21:28:36.000Z"
     },
     {
       "source": "Power Platform Blog",
@@ -91,12 +155,52 @@
       "publishedAt": "2026-12-18T17:00:00.000Z"
     },
     {
+      "source": "Microsoft Developer Blogs",
+      "category": "Developer",
+      "title": "How do I parse the XML from an MMC snap-in to get the icon?",
+      "link": "https://devblogs.microsoft.com/oldnewthing/20261218-00/?p=112961",
+      "summary": "A customer wanted to get the icon for an MMC snap-in. They looked at the file in a hex editor and realized that it's just XML. And there's a section that seems to talk about icons. For example, perfmon.msc has a node that says But one of them is weird",
+      "publishedAt": "2026-12-18T15:00:00.000Z"
+    },
+    {
       "source": "Power Platform Blog",
       "category": "Power Platform",
       "title": "Power Platform Git integration support for Power Pages",
       "link": "https://www.microsoft.com/en-us/power-platform/blog/power-pages/power-platform-git-integration-support-for-power-pages/",
       "summary": "We&#8217;re excited to announce the general availability of Power Platform Git integration for Power Pages. You can connect a Power Pages site in the development environment to an Azure DevOps Git repository, then commit site changes and pull your teammates&#8217; work from the Source control page of a solution.",
       "publishedAt": "2026-12-18T12:27:02.000Z"
+    },
+    {
+      "source": "Microsoft Developer Blogs",
+      "category": "Developer",
+      "title": "When your next development project can&#039;t wait",
+      "link": "https://devblogs.microsoft.com/visualstudio/when-your-next-development-project-cant-wait",
+      "summary": "",
+      "publishedAt": "2026-12-17T23:30:25.000Z"
+    },
+    {
+      "source": "Microsoft Developer Blogs",
+      "category": "Developer",
+      "title": "What Really Happens When You Add a Model-Driven App to a Solution?",
+      "link": "https://devblogs.microsoft.com/powerplatform/what-really-happens-when-you-add-a-model-driven-app-to-a-solution",
+      "summary": "Why a model-driven app should be treated as a graph of Dataverse components and dependencies, and how that model improves packaging and troubleshooting. You built a model-driven app and now want to move it to another environment. The workflow sounds straightforward: add the app to a solution, export it, import it, and publi",
+      "publishedAt": "2026-12-17T22:35:59.000Z"
+    },
+    {
+      "source": "Microsoft Developer Blogs",
+      "category": "Developer",
+      "title": "Announcing database branching for the Azure Cosmos DB Emulator in public preview!",
+      "link": "https://devblogs.microsoft.com/cosmosdb/announcing-database-branching-for-the-azure-cosmos-db-emulator-in-public-preview",
+      "summary": "In AI Agents: Meet the Azure Cosmos DB vNext Emulator, we looked at how a coding agent can start the emulator, load some data and test its changes. What happens when you have two agents working on the same appli",
+      "publishedAt": "2026-12-17T21:20:42.000Z"
+    },
+    {
+      "source": "Microsoft Developer Blogs",
+      "category": "Developer",
+      "title": "Announcing TypeScript 7.1",
+      "link": "https://devblogs.microsoft.com/typescript/announcing-typescript-7-1",
+      "summary": "Today we're excited to announce the release of TypeScript 7.1! If you're not familiar with TypeScript, it's a language that builds on JavaScript by adding syntax for types. Using TypeScript's compiler and type-checker (tsc) allows you to catch bugs early by checking your code for common issues like missing null checks,",
+      "publishedAt": "2026-12-17T21:19:39.000Z"
     },
     {
       "source": "Microsoft Security Blog",
@@ -107,6 +211,14 @@
       "publishedAt": "2026-12-17T21:07:16.000Z"
     },
     {
+      "source": "Microsoft Developer Blogs",
+      "category": "Developer",
+      "title": "Containers without Docker Desktop: Podman, WSLc, and Aspire",
+      "link": "https://devblogs.microsoft.com/aspire/aspire-containers-without-docker",
+      "summary": "For a lot of developers, \"containers\" and \"Docker\" mean the same thing. Need to run Postgres locally? Install Docker Desktop. But containers aren't a Docker-only technology. Images and runtimes follow open standards from the Open Container Initiative (OCI), and there are good alternatives to",
+      "publishedAt": "2026-12-17T21:00:00.000Z"
+    },
+    {
       "source": "Azure Updates",
       "category": "Azure",
       "title": "[Launched] Generally Available: Service Tags for Inbound Access Rules in network security perimeter",
@@ -115,12 +227,44 @@
       "publishedAt": "2026-12-17T19:46:21.000Z"
     },
     {
+      "source": "Microsoft Developer Blogs",
+      "category": "Developer",
+      "title": "Checkpointing LLM training at 36,000 ranks: what broke and what scaled",
+      "link": "https://devblogs.microsoft.com/engineering-at-microsoft/checkpointing-llm-training-at-36000-ranks-what-broke-and-what-scaled",
+      "summary": "Checkpointing large models is usually framed as a bandwidth problem: how fast thousands of GPUs can push terabytes to storage. That part parallelizes well, since every rank writes its own shards. What gave us trouble was much smaller. Around the tensor writes, every ran",
+      "publishedAt": "2026-12-17T19:32:48.000Z"
+    },
+    {
+      "source": "Microsoft Developer Blogs",
+      "category": "Developer",
+      "title": "Hyperscale legacy pricing has ended: all provisioned databases now use current pricing",
+      "link": "https://devblogs.microsoft.com/azure-sql/hyperscale-legacy-pricing-has-ended-all-provisioned-databases-now-use-current-pricing",
+      "summary": "In November 2023, we announced lower, simplified pricing for Azure SQL Database Hyperscale.",
+      "publishedAt": "2026-12-17T18:53:03.000Z"
+    },
+    {
+      "source": "Microsoft Developer Blogs",
+      "category": "Developer",
+      "title": "Upcoming security change to Microsoft Graph PowerShell interactive sign-in",
+      "link": "https://devblogs.microsoft.com/microsoft365dev/upcoming-security-change-to-microsoft-graph-powershell-interactive-sign-in",
+      "summary": "Microsoft is strengthening browser-based interactive sign-in for the default Microsoft Graph PowerShell application. Starting February 23, 2027, we will require a secure browser response that restricts authorization codes from being returned in localhost URL query strings. If you use Microsoft Graph PowerShell version 2.36.0 or earlier with",
+      "publishedAt": "2026-12-17T18:31:52.000Z"
+    },
+    {
       "source": "Azure Updates",
       "category": "Azure",
       "title": "[Launched] Generally Available: SqlClient | AI Skill for SDS to MDS migration and MDS to latest MDS",
       "link": "https://azure.microsoft.com/updates?id=583435",
       "summary": "A new agent skill for GitHub Copilot, Claude Code, Codex, and Cursor migrates .NET applications from System.Data.SqlClient to Microsoft.Data.SqlClient, or upgrades older Microsoft.Data.SqlClient versions. It builds a baseline, maps release-note changes to",
       "publishedAt": "2026-12-17T18:17:28.000Z"
+    },
+    {
+      "source": "Microsoft Developer Blogs",
+      "category": "Developer",
+      "title": "What&#039;s new for AI in .NET 11",
+      "link": "https://devblogs.microsoft.com/dotnet/whats-new-for-ai-dotnet-11",
+      "summary": "Microsoft.Extensions.AI (MEAI) started with a few core types. IChatClient chatted with a model, IEmbeddingGenerator turned text into vectors, and IImageGenerator was an early start on images. You sent messages, got text back, and maybe let the model call a C# method. Since then, the",
+      "publishedAt": "2026-12-17T18:05:00.000Z"
     },
     {
       "source": "Azure Blog",
@@ -139,12 +283,36 @@
       "publishedAt": "2026-12-17T16:34:18.000Z"
     },
     {
+      "source": "Microsoft Developer Blogs",
+      "category": "Developer",
+      "title": "What was the native font control in the common controls library?",
+      "link": "https://devblogs.microsoft.com/oldnewthing/20261217-00/?p=112959",
+      "summary": "One of the controls in the Windows common controls library is something called the \"native font control\". What is this guy? dwICC: The set of bit flags that indicate which common control classes will be loaded from the DLL. This can be",
+      "publishedAt": "2026-12-17T15:00:00.000Z"
+    },
+    {
       "source": "Power Platform Blog",
       "category": "Power Platform",
       "title": "Introducing near real-time data refresh for Power Pages",
       "link": "https://www.microsoft.com/en-us/power-platform/blog/power-pages/introducing-near-real-time-data-refresh-for-power-pages/",
       "summary": "Keeping information up to date is essential for delivering seamless digital experiences. When data changes in Dataverse, customers and partners interacting with your Power Pages website expect to see those updates without unnecessary delays. We&#8217;re introducing near-real-time server-side cache invalidation for Power Pages to close this gap for changes made outside the website.",
       "publishedAt": "2026-12-17T08:49:20.000Z"
+    },
+    {
+      "source": "Microsoft Developer Blogs",
+      "category": "Developer",
+      "title": "Transformation capacity: How to move from AI pilot to production",
+      "link": "https://devblogs.microsoft.com/microsoft-frontier-company-engineering/transformation-capacity-ai-pilot-to-production",
+      "summary": "When I discuss agentic business workflows with a customer's leadership team, I present this question and the room usually goes quiet: Of all your AI pilots, how many reached production, how many produced measurable value against a baseline someone agreed to up front, and how many made the next use case faster and",
+      "publishedAt": "2026-12-17T08:00:00.000Z"
+    },
+    {
+      "source": "Microsoft Developer Blogs",
+      "category": "Developer",
+      "title": "MSVC Build Tools Preview updates - December 2026",
+      "link": "https://devblogs.microsoft.com/cppblog/msvc-build-tools-preview-updates-december-2026",
+      "summary": "The MSVC Build Tools Preview is updated regularly with the latest features and fixes from the MSVC development team. This post covers the last month's updates of the Preview build tools, currently v14.53. This encompasses changes across the compiler frontend, backend, linker, standard library, and related tools. Although you can acquire the",
+      "publishedAt": "2026-12-16T23:15:52.000Z"
     },
     {
       "source": "Azure Blog",
@@ -177,6 +345,14 @@
       "link": "https://devblogs.microsoft.com/webiq/what-is-microsoft-web-iq",
       "summary": "What is Microsoft Web IQ? Microsoft Web IQ is a suite of AI-native web search and grounding APIs that gives LLMs, AI agents and applications access to current, relevant web information. Your agent sends a question",
       "publishedAt": "2026-12-16T16:47:27.000Z"
+    },
+    {
+      "source": "Microsoft Developer Blogs",
+      "category": "Developer",
+      "title": "How can my top-level window intercept all keyboard messages destinated for child windows?",
+      "link": "https://devblogs.microsoft.com/oldnewthing/20261216-00/?p=112957",
+      "summary": "A customer wanted to create a top-level window with a bunch of child windows, and they were frustrated by the \"stupid design\" that keyboard messages are dispatched directly to the focus window because they wanted certain keyboard shortcuts to be active regardless of which child window has focus. They could do this by subclassing every child",
+      "publishedAt": "2026-12-16T15:00:00.000Z"
     },
     {
       "source": "Microsoft Developer Blogs",
