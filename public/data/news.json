@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-22T18:04:24.531Z",
-  "itemCount": 2016,
+  "generatedAt": "2026-12-23T00:09:07.806Z",
+  "itemCount": 2021,
   "sources": [
     {
       "name": "Azure Updates",
@@ -41,6 +41,38 @@
       "link": "https://devblogs.microsoft.com/vscode-blog/visual-studio-code-1.152-(insiders)",
       "summary": "Learn what's new in Visual Studio Code 1.152 (Insiders) Read the full article",
       "publishedAt": "2027-01-06T17:00:00.000Z"
+    },
+    {
+      "source": "Microsoft Developer Blogs",
+      "category": "Developer",
+      "title": "The Workaround That Outlived the Problem",
+      "link": "https://devblogs.microsoft.com/visualstudio/the-workaround-that-outlived-the-problem",
+      "summary": "",
+      "publishedAt": "2026-12-22T22:30:52.000Z"
+    },
+    {
+      "source": "Microsoft Developer Blogs",
+      "category": "Developer",
+      "title": "WinAppCLI 0.9 is here: DevTools and Hot Reload for Microsoft.UI.Reactor (and more)",
+      "link": "https://devblogs.microsoft.com/ifdef-windows/winappcli-0-9-release-reactor-devtools",
+      "summary": "Windows App Deve",
+      "publishedAt": "2026-12-22T18:05:48.000Z"
+    },
+    {
+      "source": "Microsoft Developer Blogs",
+      "category": "Developer",
+      "title": "Get-AppxPackage -PackageTypeFilter",
+      "link": "https://devblogs.microsoft.com/insidemsix/get-appxpackage-packagetypefilter",
+      "summary": "\"Why doesn't Get-AppxPackage show my Optional package?\" Backwards compatibility. Microsoft introduced the PowerShell *-Appx* cmdlets in Windows 8, when MSIX was born.1 At the time, the only package types were",
+      "publishedAt": "2026-12-22T17:00:25.000Z"
+    },
+    {
+      "source": "Microsoft Developer Blogs",
+      "category": "Developer",
+      "title": "PowerToys 0.103 is here: a big reliability push, a Command Palette tray menu, and Paste as JPG",
+      "link": "https://devblogs.microsoft.com/commandline/powertoys-0-103-is-here-a-big-reliability-push-a-command-palette-tray-menu-and-paste-as-jpg",
+      "summary": "We're back with a fresh PowerToys re",
+      "publishedAt": "2026-12-22T11:35:42.000Z"
     },
     {
       "source": "Microsoft Security Blog",
@@ -105,6 +137,14 @@
       "link": "https://devblogs.microsoft.com/oldnewthing/20261221-00/?p=112968",
       "summary": "Some time ago, there was a program that wanted to do point clustering on a map. They had a collection of points of interest that were being shown on a map, and they wanted to show each individual point when the map is zoomed in, but as the user zooms out, they want the points that overlap or are close to overlapping to be grouped into clust",
       "publishedAt": "2026-12-21T15:00:00.000Z"
+    },
+    {
+      "source": "Azure Blog",
+      "category": "Azure",
+      "title": "GPT-Ada joins 6.3 Astra in Microsoft Foundry: Frontier intelligence for the world’s hardest problems, from the cloud customers trust",
+      "link": "https://azure.microsoft.com/en-us/blog/gpt-ada-joins-6-3-astra-in-microsoft-foundry-frontier-intelligence-for-the-worlds-hardest-problems-from-the-cloud-customers-trust/",
+      "summary": "OpenAI's GPT-Ada arrives in Microsoft Foundry in private preview for a select group of customers.",
+      "publishedAt": "2026-12-21T14:00:00.000Z"
     },
     {
       "source": "Microsoft Developer Blogs",
