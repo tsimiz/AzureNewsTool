@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-28T12:05:26.094Z",
-  "itemCount": 2024,
+  "generatedAt": "2026-12-28T18:04:28.225Z",
+  "itemCount": 2025,
   "sources": [
     {
       "name": "Azure Updates",
@@ -41,6 +41,14 @@
       "link": "https://devblogs.microsoft.com/vscode-blog/visual-studio-code-1.152-(insiders)",
       "summary": "Learn what's new in Visual Studio Code 1.152 (Insiders) Read the full article",
       "publishedAt": "2027-01-06T17:00:00.000Z"
+    },
+    {
+      "source": "Azure Updates",
+      "category": "Azure",
+      "title": "[In preview] Public Preview: One click upgrade to Hyperscale",
+      "link": "https://azure.microsoft.com/updates?id=583246",
+      "summary": "The new upgrade to Azure SQL Database Hyperscale experience in SQL Server Management Studio (SSMS) provides an integrated, end-to-end path to modernize SQL Server databases to Azure. Directly from SSMS, you can assess your databases for Hyperscale readine",
+      "publishedAt": "2026-12-28T16:59:02.000Z"
     },
     {
       "source": "Microsoft Security Blog",
