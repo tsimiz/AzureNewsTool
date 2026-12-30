@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-30T12:05:00.910Z",
-  "itemCount": 2026,
+  "generatedAt": "2026-12-30T18:04:07.340Z",
+  "itemCount": 2027,
   "sources": [
     {
       "name": "Azure Updates",
@@ -41,6 +41,14 @@
       "link": "https://devblogs.microsoft.com/vscode-blog/visual-studio-code-1.152-(insiders)",
       "summary": "Learn what's new in Visual Studio Code 1.152 (Insiders) Read the full article",
       "publishedAt": "2027-01-06T17:00:00.000Z"
+    },
+    {
+      "source": "Power Platform Blog",
+      "category": "Power Platform",
+      "title": "Customize Power Pages with Client API: Generally Available",
+      "link": "https://www.microsoft.com/en-us/power-platform/blog/power-pages/customize-power-pages-with-client-api-generally-available/",
+      "summary": "The Power Pages client API is generally available, giving your scripts a supported way to work with a page without depending on its HTML structure. If you&#8217;ve written custom JavaScript code for a Power Pages site, you&#8217;ve probably used selectors that find a field by its position in the markup.",
+      "publishedAt": "2026-12-30T06:25:00.000Z"
     },
     {
       "source": "Azure Updates",
