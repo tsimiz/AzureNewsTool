@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-30T18:04:07.340Z",
-  "itemCount": 2027,
+  "generatedAt": "2026-12-31T00:09:12.796Z",
+  "itemCount": 2028,
   "sources": [
     {
       "name": "Azure Updates",
@@ -41,6 +41,14 @@
       "link": "https://devblogs.microsoft.com/vscode-blog/visual-studio-code-1.152-(insiders)",
       "summary": "Learn what's new in Visual Studio Code 1.152 (Insiders) Read the full article",
       "publishedAt": "2027-01-06T17:00:00.000Z"
+    },
+    {
+      "source": "Microsoft Security Blog",
+      "category": "Security",
+      "title": "Turning threat intelligence into action: Strengthening defenses against emerging AI-powered attacks",
+      "link": "https://www.microsoft.com/en-us/security/blog/2026/12/30/turning-threat-intelligence-into-action-strengthening-defenses-against-emerging-ai-powered-attacks/",
+      "summary": "Building on our December 11 customer guidance and the new agentic defenses we introduced on December 21, this post shows how Microsoft Perception and Microsoft Defender apply to the threats Microsoft Threat Intelligence reported last week.",
+      "publishedAt": "2026-12-30T21:00:00.000Z"
     },
     {
       "source": "Power Platform Blog",
